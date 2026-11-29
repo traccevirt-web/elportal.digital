@@ -1,0 +1,8 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portales de México</title>
+<link rel="stylesheet" href="assets/style.css"><body style="text-align:center">
+<div class="wrap" style="padding-top:40px"><img src="assets/logos/portales-de-mexico.png" alt="Portales de México" style="margin:auto;max-width:720px">
+<h2>¿A qué portal quieres entrar?</h2><div class="grid g-3" id="c" style="max-width:900px;margin:auto"></div></div>
+<script src="assets/config.js"></script><script>
+const L=[['ixtapa','Portal de Ixtapa','Ixtapa-Zihuatanejo, Gro.'],['acapulco','Portal de Acapulco','Acapulco, Gro.'],['lzc','Portal LZC','Lázaro Cárdenas, Mich.']];
+c.innerHTML=L.map(([k,n,s])=>`<a class="box" href="${(PORTAL_CONFIG.links||{})[k]||k+'/'}" style="padding:30px"><h3 style="font-size:20px">${n}</h3><small>${s}</small><p><span class="btn">Entrar</span></p></a>`).join('');
+</script></html>

@@ -1,0 +1,27 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Negocio</title>
+<link rel="stylesheet" href="assets/style.css"><body data-base=""><div id="app"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="assets/config.js"></script><script src="assets/demo.js"></script><script src="assets/app.js"></script>
+<script>(async()=>{
+const p=new URLSearchParams(location.search),c=p.get('c')||'ixtapa';
+const b=(await get('businesses',c)).find(x=>x.slug===p.get('b'));
+if(!b){$('#app').innerHTML='<div class="wrap">Negocio no encontrado. <a href="'+c+'/">Volver</a></div>';return;}
+const [imgs,promos,evs]=await Promise.all([get('business_images',null),get('promotions',c),get('events',c)]);
+const paid=b.plan!=='free',M=k=>paid&&(b.modules||{})[k];   // REGLA COMERCIAL: módulos solo con plan de pago
+const ph=imgs.filter(i=>i.business_id===b.id).sort((x,y)=>x.sort-y.sort).slice(0,M('gallery')?10:5);
+const pr=promos.filter(x=>x.business_id===b.id&&x.active!==false);const ev=evs.filter(x=>x.business_id===b.id);
+const wa=n=>`https://wa.me/${(b.whatsapp||'').replace(/\D/g,'')}?text=${encodeURIComponent(n)}`;
+const d=.004,map=`https://www.openstreetmap.org/export/embed.html?bbox=${b.lng-d},${b.lat-d},${+b.lng+d},${+b.lat+d}&marker=${b.lat},${b.lng}`;
+document.title=b.name;document.body.className='t'+(b.template||1);
+const info=`<div class="box kv"><p>📍 <span>${esc(b.address)}</span></p><p>🕒 <span>${esc(b.hours)}</span></p><p>📞 <a href="tel:${esc(b.phone)}">${esc(b.phone)}</a></p>
+${M('links')?`<p><a class="btn ghost" href="${esc(b.facebook)}" target="_blank" rel="noopener">Facebook</a> ${b.website?`<a class="btn ghost" href="${esc(b.website)}" target="_blank" rel="noopener">Sitio web</a>`:''}</p>`:`<p><span>Redes: ${esc(b.instagram||'')}</span></p>`}
+${M('whatsapp')?`<p><a class="btn" href="${wa('Hola, quiero información de '+b.name)}" target="_blank">WhatsApp</a></p>`:''}
+${M('reservations')?`<p><a class="btn" href="${wa('Hola, quiero reservar en '+b.name)}" target="_blank">Reservar</a></p>`:''}</div>`;
+const mapB=`<div class="sec"><h2>Ubicación</h2><iframe src="${map}" loading="lazy"></iframe><p><a class="btn ghost" href="${esc(b.lynk_url||'#')}" target="_blank">Ver en mapa LYNK</a></p></div>`;
+const galB=`<div class="sec"><h2>Galería</h2><div class="gal">${ph.map(i=>`<img src="${esc(i.url)}" loading="lazy" alt="">`).join('')}</div></div>`;
+const evB=M('events')?`<div class="sec"><h2>Próximos eventos</h2>${ev.map(e=>`<div class="box" style="margin:6px 0"><b>${esc(e.title)}</b><br><small>${new Date(e.starts_at).toLocaleString('es-MX',{dateStyle:'full',timeStyle:'short'})}</small></div>`).join('')||'<small>Pronto</small>'}</div>`:'';
+const prB=M('promos')&&pr.length?`<div class="sec"><h2>Promociones</h2>${pr.map(x=>`<div class="box promo" style="margin:6px 0"><b>${esc(x.title)}</b><br>${esc(x.body)}</div>`).join('')}</div>`:'';
+const fbB=M('facebook')?`<div class="sec"><h2>Facebook</h2><iframe src="https://www.facebook.com/plugins/page.php?href=${encodeURIComponent(b.facebook)}&tabs=timeline&width=500&height=500" style="min-height:500px"></iframe></div>`:'';
+$('#app').innerHTML=`<div class="bh" style="background-image:url('${esc(b.cover)}')"><div class="in"><div class="wrap"><div class="logo" style="background-image:url('${esc(b.logo)}')"></div><div><h1>${esc(b.name)}</h1><a href="${c}/#sociales" style="color:var(--or)">← Portal ${esc(CITIES[c]?.n)}</a></div></div></div></div>
+<div class="wrap"><div class="cols"><div>${b.template==2?'':info}<div class="sec"><h2>Sobre nosotros</h2><p>${esc(b.description)}</p></div>${prB}${galB}${evB}${fbB}</div><div>${b.template==2?info:''}${mapB}${slot('side',[],'rect')}</div></div></div>`;
+})();</script></html>

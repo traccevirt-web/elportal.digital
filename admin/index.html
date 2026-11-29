@@ -1,0 +1,41 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Panel · Portales de México</title>
+<link rel="stylesheet" href="../assets/style.css"><body><div id="app"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="../assets/config.js"></script>
+<script>
+const CFG=PORTAL_CONFIG,$=(s)=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Cada tabla: campos "nombre:tipo" (t=texto largo, n=número, b=sí/no, j=json). d=valores por defecto.
+const T={
+ articles:{l:'Noticias',f:['title','subtitle','body:t','image','city_id','category','priority:n','is_manual:b','status','source_name','source_url'],d:{is_manual:true,status:'published',priority:5},o:'published_at'},
+ sources:{l:'Fuentes',f:['name','url','kind','city_id','category','keywords','active:b'],d:{kind:'rss',active:true}},
+ businesses:{l:'Negocios',f:['name','slug','city_id','category','template:n','plan','logo','cover','description:t','address','lat:n','lng:n','hours','phone','instagram','facebook','whatsapp','website','facebook_embed','lynk_url','modules:j','owner_id','active:b','featured:b'],d:{category:'bar',template:1,plan:'free',active:true,modules:{}},o:'name'},
+ business_images:{l:'Fotos de negocio',f:['business_id','url','sort:n'],d:{sort:0}},
+ events:{l:'Eventos',f:['business_id','city_id','title','starts_at','description:t','image']},
+ promotions:{l:'Promociones',f:['business_id','city_id','title','body:t','image','starts_on','ends_on','active:b'],d:{active:true}},
+ ads:{l:'Publicidad',f:['city_id','slot','title','image','link','active:b','starts_on','ends_on'],d:{slot:'top',active:true}},
+ users:{l:'Usuarios',f:['id','email','role','business_id'],d:{role:'owner'}},
+ settings:{l:'Configuración',f:['key','value'],pk:'key'}};
+const sb=CFG.url?supabase.createClient(CFG.url,CFG.key):null;let cur='dashboard';
+async function boot(){
+ if(!sb){$('#app').innerHTML='<div class="wrap" style="padding:40px">Configura Supabase en assets/config.js para usar el panel.</div>';return;}
+ const {data:{session}}=await sb.auth.getSession();
+ if(!session){$('#app').innerHTML=`<div class="wrap" style="max-width:360px;padding-top:60px"><h2>Panel</h2><label>Correo</label><input id="e"><label>Contraseña</label><input id="p" type="password"><p><button class="btn" onclick="login()">Entrar</button></p><small id="m"></small></div>`;return;}
+ nav();}
+async function login(){const {error}=await sb.auth.signInWithPassword({email:$('#e').value,password:$('#p').value});error?$('#m').textContent=error.message:boot();}
+function nav(){$('#app').innerHTML=`<div class="adm"><aside><b>Portales de México</b><br><br><a onclick="go('dashboard')">Dashboard</a>${Object.entries(T).map(([k,v])=>`<a data-k="${k}" onclick="go('${k}')">${v.l}</a>`).join('')}<a onclick="sb.auth.signOut().then(boot)">Salir</a></aside><main id="main"></main></div>`;go(cur);}
+async function go(k){cur=k;document.querySelectorAll('aside a').forEach(a=>a.classList.toggle('on',a.dataset.k===k));const m=$('#main');
+ if(k==='dashboard'){const c=await Promise.all(Object.keys(T).map(async t=>[T[t].l,(await sb.from(t).select('*',{count:'exact',head:true})).count??0]));
+  m.innerHTML='<h2>Dashboard</h2><div class="grid g-5">'+c.map(([l,n])=>`<div class="box"><div class="stat">${n}</div>${l}</div>`).join('')+'</div>';return;}
+ const t=T[k],pk=t.pk||'id';let q=sb.from(k).select('*').limit(200);if(t.o)q=q.order(t.o,{ascending:t.o==='name'});const {data,error}=await q;
+ m.innerHTML=`<h2>${t.l} <button class="btn" onclick="edit('${k}')">+ Nuevo</button></h2>${error?error.message:''}<table><tr>${t.f.slice(0,5).map(f=>`<th>${f.split(':')[0]}</th>`).join('')}<th></th></tr>${(data||[]).map(r=>`<tr>${t.f.slice(0,5).map(f=>`<td>${esc(typeof r[f.split(':')[0]]==='object'?JSON.stringify(r[f.split(':')[0]]):r[f.split(':')[0]])}</td>`).join('')}<td><a class="btn ghost" onclick='edit("${k}",${JSON.stringify(r[pk])})'>Editar</a></td></tr>`).join('')}</table>`;}
+async function edit(k,id){const t=T[k],pk=t.pk||'id';let r={...(t.d||{})};
+ if(id!==undefined){r=(await sb.from(k).select('*').eq(pk,id).single()).data;}
+ $('#main').innerHTML=`<h2>${t.l}</h2><div class="frm">${t.f.map(f=>{const[n,ty]=f.split(':');let v=r[n]??'';if(ty==='j')v=JSON.stringify(v||{});
+  return `<div><label>${n}</label>${ty==='t'||ty==='j'?`<textarea id="f_${n}" rows="4">${esc(v)}</textarea>`:ty==='b'?`<input type="checkbox" id="f_${n}" ${v?'checked':''}>`:`<input id="f_${n}" ${ty==='n'?'type="number" step="any"':''} value="${esc(v)}">`}</div>`}).join('')}</div>
+  <p><button class="btn" onclick='save("${k}",${JSON.stringify(id??null)})'>Guardar</button> ${id!==undefined?`<button class="btn ghost" onclick='del("${k}",${JSON.stringify(id)})'>Eliminar</button>`:''} <a onclick="go('${k}')" style="cursor:pointer">Cancelar</a></p><small id="msg"></small>`;}
+async function save(k,id){const t=T[k],pk=t.pk||'id',o={};
+ try{t.f.forEach(f=>{const[n,ty]=f.split(':'),el=$('#f_'+n);let v=ty==='b'?el.checked:el.value;if(ty==='n')v=v===''?null:Number(v);else if(ty==='j')v=JSON.parse(v||'{}');else if(v==='')v=null;o[n]=v;});}catch(e){$('#msg').textContent='JSON inválido: '+e.message;return;}
+ const {error}=id===null?await sb.from(k).insert(o):await sb.from(k).update(o).eq(pk,id);error?$('#msg').textContent=error.message:go(k);}
+async function del(k,id){if(!confirm('¿Eliminar?'))return;const {error}=await sb.from(k).delete().eq(T[k].pk||'id',id);error?alert(error.message):go(k);}
+boot();
+</script></html>

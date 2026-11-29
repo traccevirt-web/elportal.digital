@@ -1,0 +1,6 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nota</title>
+<link rel="stylesheet" href="assets/style.css"><body data-base=""><div id="app" class="wrap" style="max-width:800px;padding-top:20px"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="assets/config.js"></script><script src="assets/demo.js"></script><script src="assets/app.js"></script>
+<script>(async()=>{const p=new URLSearchParams(location.search),c=p.get('c')||'ixtapa';const a=(await get('articles',c)).find(x=>String(x.id)===p.get('id'));
+$('#app').innerHTML=`<p><a href="${c}/">← Portal ${esc(CITIES[c]?.n)}</a></p>`+(a?`<img src="${esc(a.image)}" style="border-radius:10px"><h1>${esc(a.title)}</h1><p><b>${esc(a.subtitle)}</b></p><div style="white-space:pre-wrap">${esc(a.body)}</div>`:'Nota no encontrada');})();</script></html>
