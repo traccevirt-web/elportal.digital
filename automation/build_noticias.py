@@ -14,7 +14,8 @@ FEEDS = [
     ("ixtapa", "Despertar de la Costa", "https://despertardelacosta.net/feed/", None),
     ("ixtapa", "Quadratín Guerrero", "https://guerrero.quadratin.com.mx/feed/", ("ixtapa", "zihuatanejo")),
     # Acapulco: El Sol + El Sur + estatal filtrado a la ciudad
-    ("acapulco", "El Sol de Acapulco", "https://www.elsoldeacapulco.com.mx/rss.xml", ("acapulco",)),
+    # Ojo: /rss.xml devuelve la edicion El Sol de Mexico; la de Acapulco es /rss
+    ("acapulco", "El Sol de Acapulco", "https://www.elsoldeacapulco.com.mx/rss", ("acapulco", "local")),
     # El Sur de Acapulco: su RSS responde 403 al lector; va como embed Facebook
     ("acapulco", "Quadratín Guerrero", "https://guerrero.quadratin.com.mx/feed/", ("acapulco",)),
     # Lazaro Cardenas: Gente del Balsas + Paco Rivera Noticias
@@ -56,6 +57,17 @@ def image_of(block, link):
             return html.unescape(m.group(1))
     except Exception as e:
         print("OG sin imagen", link[:70], e)
+    # WordPress sin og:image (Paco Rivera): foto destacada via REST API
+    try:
+        from urllib.parse import urlparse
+        p = urlparse(link)
+        slug = p.path.rstrip("/").rsplit("/", 1)[-1]
+        api = f"{p.scheme}://{p.netloc}/wp-json/wp/v2/posts?slug={slug}&_embed=1"
+        posts = json.loads(fetch(api, timeout=20))
+        media = posts[0]["_embedded"]["wp:featuredmedia"][0]
+        return media.get("source_url", "")
+    except Exception as e:
+        print("WP sin imagen", link[:70], e)
     return ""
 
 def when(s):
@@ -68,13 +80,22 @@ out = {"generated_at": datetime.now(timezone.utc).isoformat(), "cities": {}}
 for city, name, url, keys in FEEDS:
     rows = []
     try:
-        raw = fetch(url)
-        for block in re.findall(r"<item>(.*?)</item>", raw, re.S)[:100]:
+        # Feeds WordPress dan 10 notas por pagina; con filtro de ciudad
+        # (Quadratin estatal) hay que paginar o la ciudad queda en 0-3.
+        pages = [url] + [f"{url}?paged={n}" for n in range(2, 6)] \
+            if keys and url.endswith("/feed/") else [url]
+        blocks = []
+        for page_url in pages:
+            blocks += re.findall(r"<item>(.*?)</item>", fetch(page_url), re.S)
+            if len(blocks) >= 100:
+                break
+        for block in blocks[:100]:
             g = lambda t: (re.search(rf"<{t}>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</{t}>", block, re.S) or [None, ""])[1]
             title, link = txt(g("title")), txt(g("link"))
             if not title or not link.startswith("http"):
                 continue
-            if keys and not any(k in (title + " " + txt(g("description"))).lower() for k in keys):
+            cats = " ".join(re.findall(r"<category>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</category>", block, re.S))
+            if keys and not any(k in (title + " " + txt(g("description")) + " " + cats).lower() for k in keys):
                 continue
             summary = first_para(block)
             if len(summary) > 340:
