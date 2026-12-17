@@ -1,92 +1,136 @@
 {
- "generated_at": "2026-12-17T08:43:11.496558+00:00",
+ "generated_at": "2026-12-17T09:48:29.145575+00:00",
  "cities": {
   "ixtapa": [
    {
     "title": "Beatriz Mojica escucha quejas en foro de derechos humanos",
     "url": "https://guerrero.quadratin.com.mx/beatriz-mojica-escucha-quejas-en-foro-de-derechos-humanos/",
     "source": "Quadratín Guerrero",
-    "date": "2026-12-17T04:25:16+00:00"
-   },
-   {
-    "title": "Aprueba Uagro cuatro nuevas licenciaturas y especialidades de posgrado",
-    "url": "https://guerrero.quadratin.com.mx/aprueba-uagro-cuatro-nuevas-licenciaturas-y-especialidades-de-posgrado/",
-    "source": "Quadratín Guerrero",
-    "date": "2026-12-17T03:51:44+00:00"
-   },
-   {
-    "title": "Rechazan hoteleros de Chilpancingo nuevo impuesto a hoteles en Acapulco",
-    "url": "https://guerrero.quadratin.com.mx/rechazan-hoteleros-de-chilpancingo-nuevo-impuesto-a-hoteles-en-acapulco/",
-    "source": "Quadratín Guerrero",
-    "date": "2026-12-17T03:28:50+00:00"
-   },
-   {
-    "title": "Sin pago 13 empleados de centro comunitario en Ayutla desde octubre, acusan",
-    "url": "https://guerrero.quadratin.com.mx/sin-pago-13-empleados-de-centro-comunitario-en-ayutla-desde-octubre-acusan/",
-    "source": "Quadratín Guerrero",
-    "date": "2026-12-17T03:14:00+00:00"
-   },
-   {
-    "title": "Alistan Guerrero y ACNUR capacitación para operar refugios temporales",
-    "url": "https://guerrero.quadratin.com.mx/alistan-guerrero-y-acnur-capacitacion-para-operar-refugios-temporales/",
-    "source": "Quadratín Guerrero",
-    "date": "2026-12-17T02:44:33+00:00"
-   },
-   {
-    "title": "Conmemoran 78 años de Bomberos de Acapulco con jornadas de capacitación",
-    "url": "https://guerrero.quadratin.com.mx/conmemoran-78-anos-de-bomberos-de-acapulco-con-jornadas-de-capacitacion/",
-    "source": "Quadratín Guerrero",
-    "date": "2026-12-17T02:42:13+00:00"
+    "date": "2026-12-17T04:25:16+00:00",
+    "image": "https://guerrero.quadratin.com.mx/www/wp-content/uploads/2026/12/bety1-1160x700.png",
+    "summary": "ACAPULCO, Gro., 16 de diciembre de 2026.- La precandidata única de Morena a la gubernatura de Guerrero, Beatriz Mojica Morga, recabó propuestas de distintos sectores de la población durante el foro Escucha para Transformar, enfocado en derechos humanos. En su mensaje de cierre, Mojica Morga afirmó que existe una deuda con los…"
    },
    {
     "title": "Marina en coordinación con el Ayuntamiento de Zihuatanejo participa en jornada de limpieza de ecosistemas marinos en Zihuatanejo",
     "url": "https://despertardelacosta.net/marina-en-coordinacion-con-el-ayuntamiento-de-zihuatanejo-participa-en-jornada-de-limpieza-de-ecosistemas-marinos-en-zihuatanejo/",
     "source": "Despertar de la Costa",
-    "date": "2026-12-16T20:27:05+00:00"
+    "date": "2026-12-16T20:27:05+00:00",
+    "image": "https://despertardelacosta.net/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-1.32.42-PM.jpeg",
+    "summary": "En Zihuatanejo de Azueta, Gro., la Secretaría de Marina informó que ayer realizó una jornada como parte de CIMARES, la Comisión Intersecretarial para el Manejo Sustentable de Mares y Costas. Por medio de la Armada de México y la Décima Octava Zona Naval, personal naval limpió ecosistemas marinos junto al muelle principal, el canal de…"
+   },
+   {
+    "title": "Aprueba Uagro cuatro nuevas licenciaturas y especialidades de posgrado",
+    "url": "https://guerrero.quadratin.com.mx/aprueba-uagro-cuatro-nuevas-licenciaturas-y-especialidades-de-posgrado/",
+    "source": "Quadratín Guerrero",
+    "date": "2026-12-17T03:51:44+00:00",
+    "image": "https://guerrero.quadratin.com.mx/www/wp-content/uploads/2026/12/image-191-1160x700.png",
+    "summary": "ACAPULCO, Gro., 16 de diciembre de 2026.- El H. Consejo Universitario de la Universidad Autónoma de Guerrero (Uagro) aprobó por unanimidad la creación de cuatro nuevos programas educativos de licenciatura y posgrado, durante la Sesión Ordinaria celebrada este miércoles en modalidad híbrida. Con esta determinación, la Uagro amplía su…"
    },
    {
     "title": "Secretaría de Relaciones Exteriores niega oficina de pasaportes para Zihuatanejo",
     "url": "https://despertardelacosta.net/secretaria-de-relaciones-exteriores-niega-oficina-de-pasaportes-para-zihuatanejo/",
     "source": "Despertar de la Costa",
-    "date": "2026-12-16T20:22:56+00:00"
+    "date": "2026-12-16T20:22:56+00:00",
+    "image": "https://despertardelacosta.net/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-8.03.27-PM.jpeg",
+    "summary": "La Secretaría de Relaciones Exteriores rechazó la instalación de una oficina de enlace para la expedición de pasaportes en Zihuatanejo, pese a que el gobierno municipal dispone de instalaciones y personal capacitado para ofrecer este servicio desde hace más de tres años, informó la presidenta municipal, Liz Tapia Castro."
+   },
+   {
+    "title": "Rechazan hoteleros de Chilpancingo nuevo impuesto a hoteles en Acapulco",
+    "url": "https://guerrero.quadratin.com.mx/rechazan-hoteleros-de-chilpancingo-nuevo-impuesto-a-hoteles-en-acapulco/",
+    "source": "Quadratín Guerrero",
+    "date": "2026-12-17T03:28:50+00:00",
+    "image": "https://guerrero.quadratin.com.mx/www/wp-content/uploads/2026/12/hotelero-1160x700.jpeg",
+    "summary": "CHILPANCINGO, Gro., 16 de diciembre de 2026.- La Asociación Mexicana de Hoteles y Moteles de Chilpancingo rechazó el nuevo cobro de 35.19 pesos por habitación ocupada por noche, aprobado por el Congreso de Guerrero para Acapulco en la Ley de Ingresos municipal de 2027, al considerar que representa una doble carga fiscal para el sector…"
+   },
+   {
+    "title": "No regresa el 100% del impuesto al hospedaje para promoción turística",
+    "url": "https://despertardelacosta.net/no-regresa-el-100-del-impuesto-al-hospedaje-para-promocion-turistica/",
+    "source": "Despertar de la Costa",
+    "date": "2026-12-16T20:21:44+00:00",
+    "image": "https://despertardelacosta.net/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-8.01.35-PM.jpeg",
+    "summary": "La Comisión de Turismo del Consejo Coordinador Empresarial de Guerrero solicitó al gobierno estatal y al Congreso local restituir el 100 por ciento de los recursos recaudados mediante el Impuesto sobre Hospedaje para la promoción turística de Acapulco, Ixtapa-Zihuatanejo y Taxco, ante la reducción presupuestal registrada durante los…"
+   },
+   {
+    "title": "Sin pago 13 empleados de centro comunitario en Ayutla desde octubre, acusan",
+    "url": "https://guerrero.quadratin.com.mx/sin-pago-13-empleados-de-centro-comunitario-en-ayutla-desde-octubre-acusan/",
+    "source": "Quadratín Guerrero",
+    "date": "2026-12-17T03:14:00+00:00",
+    "image": "https://guerrero.quadratin.com.mx/www/wp-content/uploads/2026/12/image-187-1160x700.png",
+    "summary": "CHILPANCINGO, Gro., 16 de diciembre de 2026.- Trabajadoras del Centro Comunitario Guwa Kuma La Casa de los Saberes, ubicado en el municipio de Ayutla, denunciaron que el gobierno del estado les adeuda tres meses de honorarios a 13 empleados, correspondientes a octubre, noviembre y diciembre de este año. En un comunicado difundido este…"
+   },
+   {
+    "title": "Playas de Ixtapa-Zihuatanejo, aptas para uso recreativo estas vacaciones de invierno",
+    "url": "https://despertardelacosta.net/playas-de-ixtapa-zihuatanejo-aptas-para-uso-recreativo-estas-vacaciones-de-invierno/",
+    "source": "Despertar de la Costa",
+    "date": "2026-12-16T20:20:09+00:00",
+    "image": "https://despertardelacosta.net/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-7.57.21-PM.jpeg",
+    "summary": "Datos de la Comisión Federal para la Protección contra Riesgos Sanitarios (Cofepris), indican que las playas de Ixtapa-Zihuatanejo cumplen con los parámetros sanitarios establecidos para su uso recreativo, de acuerdo con los resultados de los muestreos realizados previo a la temporada vacacional de invierno 2026-2027, informó este…"
    }
   ],
   "acapulco": [
    {
+    "title": "Beatriz Mojica escucha quejas en foro de derechos humanos",
+    "url": "https://guerrero.quadratin.com.mx/beatriz-mojica-escucha-quejas-en-foro-de-derechos-humanos/",
+    "source": "Quadratín Guerrero",
+    "date": "2026-12-17T04:25:16+00:00",
+    "image": "https://guerrero.quadratin.com.mx/www/wp-content/uploads/2026/12/bety1-1160x700.png",
+    "summary": "ACAPULCO, Gro., 16 de diciembre de 2026.- La precandidata única de Morena a la gubernatura de Guerrero, Beatriz Mojica Morga, recabó propuestas de distintos sectores de la población durante el foro Escucha para Transformar, enfocado en derechos humanos. En su mensaje de cierre, Mojica Morga afirmó que existe una deuda con los…"
+   },
+   {
     "title": "Trump amplía a Amazon y Microsoft el acuerdo de la Casa Blanca sobre IA",
     "url": "https://oem.com.mx/elsoldemexico/finanzas/trump-amplia-a-amazon-y-microsoft-el-acuerdo-de-la-casa-blanca-sobre-ia-33634923",
     "source": "El Sol de Acapulco",
-    "date": "2026-12-16T23:06:16+00:00"
+    "date": "2026-12-16T23:06:16+00:00",
+    "image": "",
+    "summary": "El acuerdo busca articular la cooperación entre el Gobierno y las principales empresas del sector en torno al desarrollo de la superinteligencia"
+   },
+   {
+    "title": "Aprueba Uagro cuatro nuevas licenciaturas y especialidades de posgrado",
+    "url": "https://guerrero.quadratin.com.mx/aprueba-uagro-cuatro-nuevas-licenciaturas-y-especialidades-de-posgrado/",
+    "source": "Quadratín Guerrero",
+    "date": "2026-12-17T03:51:44+00:00",
+    "image": "https://guerrero.quadratin.com.mx/www/wp-content/uploads/2026/12/image-191-1160x700.png",
+    "summary": "ACAPULCO, Gro., 16 de diciembre de 2026.- El H. Consejo Universitario de la Universidad Autónoma de Guerrero (Uagro) aprobó por unanimidad la creación de cuatro nuevos programas educativos de licenciatura y posgrado, durante la Sesión Ordinaria celebrada este miércoles en modalidad híbrida. Con esta determinación, la Uagro amplía su…"
    },
    {
     "title": "Maduro buscará que se desestime el caso en su contra en EU",
     "url": "https://oem.com.mx/elsoldemexico/mundo/maduro-buscara-que-se-desestime-el-caso-en-su-contra-en-eu-33634474",
     "source": "El Sol de Acapulco",
-    "date": "2026-12-16T22:37:12+00:00"
+    "date": "2026-12-16T22:37:12+00:00",
+    "image": "",
+    "summary": "Nicolás Maduro y su esposa Cilia Flores argumentan que gozan de inmunidad como presidente y primera dama de un país soberano"
+   },
+   {
+    "title": "Rechazan hoteleros de Chilpancingo nuevo impuesto a hoteles en Acapulco",
+    "url": "https://guerrero.quadratin.com.mx/rechazan-hoteleros-de-chilpancingo-nuevo-impuesto-a-hoteles-en-acapulco/",
+    "source": "Quadratín Guerrero",
+    "date": "2026-12-17T03:28:50+00:00",
+    "image": "https://guerrero.quadratin.com.mx/www/wp-content/uploads/2026/12/hotelero-1160x700.jpeg",
+    "summary": "CHILPANCINGO, Gro., 16 de diciembre de 2026.- La Asociación Mexicana de Hoteles y Moteles de Chilpancingo rechazó el nuevo cobro de 35.19 pesos por habitación ocupada por noche, aprobado por el Congreso de Guerrero para Acapulco en la Ley de Ingresos municipal de 2027, al considerar que representa una doble carga fiscal para el sector…"
    },
    {
     "title": "Avengers: Doomsday: ¿qué son las salas Infinity Vision, las únicas donde se verán las escenas poscréditos?",
     "url": "https://oem.com.mx/elsoldemexico/gossip/avengers-doomsday-que-son-las-salas-infinity-vision-las-unicas-donde-se-veran-las-escenas-poscreditos-33634054",
     "source": "El Sol de Acapulco",
-    "date": "2026-12-16T22:31:13+00:00"
+    "date": "2026-12-16T22:31:13+00:00",
+    "image": "",
+    "summary": "Infinity Vision no es una proyección similar a IMAX, sino que se trata de una certificación aplicada a salas que cumplen determinados requisitos técnicos"
+   },
+   {
+    "title": "Sin pago 13 empleados de centro comunitario en Ayutla desde octubre, acusan",
+    "url": "https://guerrero.quadratin.com.mx/sin-pago-13-empleados-de-centro-comunitario-en-ayutla-desde-octubre-acusan/",
+    "source": "Quadratín Guerrero",
+    "date": "2026-12-17T03:14:00+00:00",
+    "image": "https://guerrero.quadratin.com.mx/www/wp-content/uploads/2026/12/image-187-1160x700.png",
+    "summary": "CHILPANCINGO, Gro., 16 de diciembre de 2026.- Trabajadoras del Centro Comunitario Guwa Kuma La Casa de los Saberes, ubicado en el municipio de Ayutla, denunciaron que el gobierno del estado les adeuda tres meses de honorarios a 13 empleados, correspondientes a octubre, noviembre y diciembre de este año. En un comunicado difundido este…"
    },
    {
     "title": "Amnistía Internacional pide acabar régimen de excepción salvadoreño, tras filtrarse cable de EU",
     "url": "https://oem.com.mx/elsoldemexico/mundo/amnistia-internacional-pide-acabar-regimen-de-excepcion-salvadoreno-tras-filtrarse-cable-de-eu-33633526",
     "source": "El Sol de Acapulco",
-    "date": "2026-12-16T20:58:55+00:00"
-   },
-   {
-    "title": "ANUIES obtiene suspensión para frenar intervención de Congreso en designación de rector de Universidad Michoacana",
-    "url": "https://oem.com.mx/elsoldemexico/mexico/anuies-obtiene-suspension-para-frenar-intervencion-de-congreso-en-designacion-de-rector-de-universidad-michoacana-33632337",
-    "source": "El Sol de Acapulco",
-    "date": "2026-12-16T20:27:46+00:00"
-   },
-   {
-    "title": "Clausuran Club Atlante por obras en suelo de conservación",
-    "url": "https://oem.com.mx/elsoldemexico/metropoli/clausuran-club-atlante-por-obras-en-suelo-de-conservacion-33633169",
-    "source": "El Sol de Acapulco",
-    "date": "2026-12-16T20:19:51+00:00"
+    "date": "2026-12-16T20:58:55+00:00",
+    "image": "",
+    "summary": "Casi 90% de los detenidos bajo el régimen salvadoreño seguiría sin juicio, según la fiscalía; Amnistía cuestiona la política antipandillas del gobierno de Bukele"
    }
   ],
   "lzc": [
@@ -94,37 +138,65 @@
     "title": "DE MOSCÚ A LC EN DOS RUEDAS: RAFAEL ZARCO RECIBE AL TROTAMUNDOS RUSO ROMÁN NAZAROV",
     "url": "https://gentedelbalsas.mx/2026/12/17/de-moscu-a-lc-en-dos-ruedas-rafael-zarco-recibe-al-trotamundos-ruso-roman-nazarov/",
     "source": "Gente del Balsas",
-    "date": "2026-12-17T06:01:10+00:00"
+    "date": "2026-12-17T06:01:10+00:00",
+    "image": "https://gentedelbalsas.mx/wp-content/uploads/2026/12/pagina1a17.jpg",
+    "summary": "* Tras recorrer 47 mil kilómetros y 21 países, el ingeniero electricista ruso, hace una pausa en el puerto michoacano, antes de emprender su recta final hacia Baja California y regresar a su país."
    },
    {
     "title": "Marina fortalece sus capacidades para salvaguardar la vida humana en la mar",
     "url": "https://gentedelbalsas.mx/2026/12/17/marina-fortalece-sus-capacidades-para-salvaguardar-la-vida-humana-en-la-mar/",
     "source": "Gente del Balsas",
-    "date": "2026-12-17T06:01:07+00:00"
+    "date": "2026-12-17T06:01:07+00:00",
+    "image": "https://gentedelbalsas.mx/wp-content/uploads/2026/12/pagina1b17.jpg",
+    "summary": "La Secretaría de Marina, a través de la Armada de México, por conducto de la Décima Sexta Zona Naval, informó que personal de la Estación Naval de Búsqueda, Rescate y Vigilancia Marítima de Lázaro Cárdenas realizó una demostración de rescate marítimo, en el malecón de la Cultura y las Artes, con el propósito de fortalecer sus…"
    },
    {
     "title": "Torres Piña encabeza preferencias electorales rumbo a la gubernatura de Michoacán, confirma El Heraldo",
     "url": "https://gentedelbalsas.mx/2026/12/17/torres-pina-encabeza-preferencias-electorales-rumbo-a-la-gubernatura-de-michoacan-confirma-el-heraldo/",
     "source": "Gente del Balsas",
-    "date": "2026-12-17T06:01:04+00:00"
+    "date": "2026-12-17T06:01:04+00:00",
+    "image": "https://gentedelbalsas.mx/wp-content/uploads/2026/12/pagina1c17.jpg",
+    "summary": "Morelia, Michoacán, a 16 de diciembre de 2026.– Carlos Torres Piña encabeza las preferencias electorales rumbo a la renovación de la gubernatura de Michoacán en 2027, de acuerdo con la más reciente encuesta de Question Mark, publicada este miércoles por El Heraldo de México en su suplemento especial Ruta 2027."
    },
    {
     "title": "Rosalinda Savala Díaz fortalece el diálogo con representantes de comunidades de la Sierra-Costa de LC",
     "url": "https://gentedelbalsas.mx/2026/12/17/rosalinda-savala-diaz-fortalece-el-dialogo-con-representantes-de-comunidades-de-la-sierra-costa-de-lc/",
     "source": "Gente del Balsas",
-    "date": "2026-12-17T06:01:01+00:00"
+    "date": "2026-12-17T06:01:01+00:00",
+    "image": "https://gentedelbalsas.mx/wp-content/uploads/2026/12/pagina1d17.jpg",
+    "summary": "La Diputada Federal Rosalinda Savala Díaz sostuvo un encuentro con representantes de diversas comunidades de la Sierra-Costa del municipio, con quienes reafirmó su compromiso de mantener un trabajo cercano a la ciudadanía."
    },
    {
     "title": "Fortalece IEM funcionamiento de consejos distritales y municipales",
     "url": "https://gentedelbalsas.mx/2026/12/17/fortalece-iem-funcionamiento-de-consejos-distritales-y-municipales/",
     "source": "Gente del Balsas",
-    "date": "2026-12-17T06:00:57+00:00"
+    "date": "2026-12-17T06:00:57+00:00",
+    "image": "https://gentedelbalsas.mx/wp-content/uploads/2026/12/pagina1e17.jpg",
+    "summary": "Morelia, Mich., 16 de diciembre de 2026.- Como parte de los trabajos de preparación y organización de las elecciones de 2027, el Consejo General del Instituto Electoral de Michoacán (IEM) aprobó reformas al Reglamento y al Manual para el Desarrollo de las Sesiones de los Consejos Distritales y Municipales, con el propósito de…"
    },
    {
     "title": "Las enfermedades no vacacionan: INEMEC",
     "url": "https://gentedelbalsas.mx/2026/12/17/las-enfermedades-no-vacacionan-inemec/",
     "source": "Gente del Balsas",
-    "date": "2026-12-17T06:00:53+00:00"
+    "date": "2026-12-17T06:00:53+00:00",
+    "image": "https://gentedelbalsas.mx/wp-content/uploads/2026/12/pagina1f17.jpg",
+    "summary": "“Más vale pasar la navidad en casa que en un hospital, advirtió el doctor Maximino César Jiménez Zavala, presidente del Instituto Nacional de Educación Médica Continua (INEMEC) Michoacán, al emitir sus recomendaciones de prevención en la presente temporada invernal a la población michoacana."
+   },
+   {
+    "title": "Cero impunidad en la SSP: Ordenan baja de 84 integrantes durante 2026",
+    "url": "https://gentedelbalsas.mx/2026/12/17/cero-impunidad-en-la-ssp-ordenan-baja-de-84-integrantes-durante-2026/",
+    "source": "Gente del Balsas",
+    "date": "2026-12-17T06:00:48+00:00",
+    "image": "https://gentedelbalsas.mx/wp-content/uploads/2026/12/pagina1h17.jpg",
+    "summary": "Morelia, Michoacán, 16 de diciembre de 2026.- La Secretaría de Seguridad Pública (SSP) separó del cargo a 84 elementos durante 2026 mediante 93 resoluciones de la Comisión de Honor y Justicia, y reiteró que no encubrirá a ningún elemento que infrinja la ley, sin importar su cargo o rango."
+   },
+   {
+    "title": "Mantiene UMSNH su autonomía y Consejo sigue unido: Miguel Ángel Villa",
+    "url": "https://gentedelbalsas.mx/2026/12/17/mantiene-umsnh-su-autonomia-y-consejo-sigue-unido-miguel-angel-villa/",
+    "source": "Gente del Balsas",
+    "date": "2026-12-17T06:00:45+00:00",
+    "image": "https://gentedelbalsas.mx/wp-content/uploads/2026/12/pagina2a17.jpg",
+    "summary": "Morelia, Mich., a 16 de diciembre de 2026.- La autonomía de la Universidad Michoacana de San Nicolás de Hidalgo (UMSNH) se mantiene firme y el Consejo Universitario continúa unido y trabajando para preservar el autogobierno de la institución, afirmó el rector Miguel Ángel Villa Álvarez."
    }
   ]
  }
