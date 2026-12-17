@@ -1,85 +1,62 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Portal LZC — Sociales, bares, noticias y vida de Lázaro Cárdenas</title>
-<meta name="description" content="Portal LZC: sociales, bares y antros al inicio, noticias enlazadas a su fuente, clima en vivo, eventos y directorio de negocios de Lázaro Cárdenas.">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Portales de México">
-<meta property="og:title" content="Portal LZC"><meta property="og:description" content="Sociales, bares, noticias, clima y eventos de Lázaro Cárdenas. Conectamos personas, negocios e información.">
-<meta property="og:url" content="https://www.elportal.digital/lzc/"><meta property="og:image" content="https://www.elportal.digital/assets/logos/portal-lzc.png">
-<meta name="twitter:card" content="summary_large_image"><style>:root{--blue:#0a4d8c;--blue2:#1280c9;--sky:#e9f3fb;--ink:#16324a;--mut:#5b7186;--line:#d7e6f2;--orange:#f26a00}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#f4f9fd;line-height:1.5}
-a{color:var(--blue);text-decoration:none}img{max-width:100%;display:block}
-.topbar{background:var(--blue);color:#fff;font-size:.85rem}.topbar div{max-width:1180px;margin:auto;padding:8px 18px;display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
-.topbar a{color:#fff;font-weight:700}.topbar a.on{background:var(--orange);padding:2px 12px;border-radius:999px}
-header{background:#fff;text-align:center;padding:26px 18px 10px;border-bottom:1px solid var(--line)}
-header .logo{width:min(680px,94vw);margin:0 auto}
-header p{color:var(--mut);margin:6px 0 14px;font-size:1.05rem}
-nav{position:sticky;top:0;background:#fff;border-bottom:2px solid var(--sky);z-index:9;box-shadow:0 2px 10px rgba(10,77,140,.06)}
-nav div{max-width:1180px;margin:auto;display:flex;gap:8px;flex-wrap:wrap;padding:10px 18px}
-nav a{font-weight:750;padding:7px 14px;border-radius:999px;background:var(--sky)}nav a:hover{background:var(--blue);color:#fff}
-.wrap{max-width:1180px;margin:auto;padding:26px 18px 60px}
-.sec{margin:44px 0 6px;font-size:clamp(1.5rem,3.4vw,2.1rem);color:var(--blue);display:flex;align-items:center;gap:12px}
-.sec:before{content:"";width:10px;height:34px;background:var(--orange);border-radius:4px}
-.sub{color:var(--mut);margin:0 0 18px}
-.bares{background:linear-gradient(135deg,#062f57,#0a4d8c 55%,#1280c9);border-radius:26px;padding:34px 30px;color:#fff;margin-top:8px}
-.bares h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.05;margin:0 0 10px}
-.bares h1 span{color:#ffb26b}.bares .sub{color:#cfe6f7}
-.grid{display:grid;gap:18px}@media(min-width:820px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}}
-.barcard{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:24px}
-.barcard h3{margin:0 0 8px;font-size:1.25rem}.barcard p{color:#d9ecfa;margin:0 0 14px}
-.tag{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:.75rem;padding:3px 10px;border-radius:999px;letter-spacing:.06em}
-.btn{display:inline-block;background:var(--orange);color:#fff!important;font-weight:850;padding:13px 24px;border-radius:999px;margin-top:10px}
-.btn.blue{background:var(--blue)}.btn.ghost{background:#fff;color:var(--blue)!important}
-.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 4px 16px rgba(10,77,140,.05)}
-.card h3{margin:0 0 8px;color:var(--blue);font-size:1.2rem}.mut{color:var(--mut)}
-ul{padding-left:1.15rem;margin:8px 0}li{margin:4px 0}
-.banner{margin:30px 0;border-radius:22px;padding:34px 28px;text-align:center}
-.banner.lynk{background:linear-gradient(135deg,#111,#3a3a3a);color:#fff}
-.banner.lynk b{color:#ff3b30}.banner h2{margin:0 0 8px;font-size:clamp(1.5rem,3.6vw,2.3rem)}
-.banner.tracce{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff}
-.adsense{border:2px dashed #a9cbe6;background:#fff;color:var(--mut);min-height:130px;display:grid;place-items:center;border-radius:22px;margin:30px 0;text-align:center;padding:20px}
-.news{display:grid;gap:18px}@media(min-width:820px){.news{grid-template-columns:1.4fr 1fr 1fr}}
-.ncard{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 4px 16px rgba(10,77,140,.05)}
-.thumb{height:150px;display:grid;place-items:center;color:#fff;font-size:2.6rem;font-weight:900;background:linear-gradient(135deg,var(--blue2),#062f57)}
-.ncard .body{padding:20px}.ncard h3{margin:6px 0 8px;color:var(--ink);font-size:1.15rem}
-.src{font-size:.8rem;font-weight:850;color:var(--orange);letter-spacing:.05em;text-transform:uppercase}
-#temp{font-size:3rem;font-weight:900;color:var(--blue);line-height:1}
-footer{background:#062f57;color:#cfe6f7;padding:38px 18px;text-align:center}
-footer img{width:min(480px,90vw);margin:0 auto 16px;background:#fff;border-radius:16px;padding:10px}
-footer a{color:#fff;font-weight:750}
-.wa{position:fixed;right:16px;bottom:16px;background:#25d366;color:#062b16;font-weight:850;padding:14px 20px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:10}
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portal LZC · El Portal de Lázaro Cárdenas</title><meta name="description" content="Noticias, sociales, antros, eventos y clima de Lázaro Cárdenas.">
+<meta property="og:title" content="Portal LZC · El Portal de Lázaro Cárdenas"><meta property="og:image" content="https://www.elportal.digital/assets/logos/portal-lzc.png"><style>
+*{box-sizing:border-box;margin:0}body{font-family:Arial,Helvetica,sans-serif;background:#f4f7fb;color:#123}
+a{text-decoration:none;color:inherit}.wrap{max-width:1180px;margin:auto;padding:0 16px}
+nav{background:#062a52;color:#fff}.nav{display:flex;gap:22px;align-items:center;padding:12px 16px;flex-wrap:wrap;font-size:15px}
+nav b{color:#ff8a1e}.nav a:hover{color:#ffb25e}.nav .sp{flex:1}.btn{background:#ff7a00;color:#fff;padding:8px 16px;border-radius:20px;font-weight:bold}
+.hero{background:linear-gradient(180deg,#0a3a6e 0%,#0d5aa6 55%,#37a6d9 100%);text-align:center;padding:34px 16px 26px;color:#fff}
+.hero img{max-width:min(680px,92%);filter:drop-shadow(0 6px 18px rgba(0,0,0,.45))}
+.hero p{letter-spacing:3px;font-size:13px;margin-top:8px;text-transform:uppercase}
+.banners{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px auto}
+.banner{border-radius:10px;padding:18px;color:#fff;min-height:92px;display:flex;flex-direction:column;justify-content:center}
+.b1{background:linear-gradient(90deg,#111,#8f1010)}.b2{background:#e8eef5;color:#789;border:1px dashed #b9c9da;text-align:center}
+.banner small{opacity:.75;letter-spacing:2px}.banner strong{font-size:22px}
+h2.sec{color:#f26d00;font-size:30px;letter-spacing:1px;margin:26px 0 14px;text-transform:uppercase}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgba(0,40,80,.12)}
+.card .ph{height:130px;display:flex;align-items:flex-end;padding:12px;color:#fff;font-weight:bold;font-size:19px}
+.card .bd{padding:12px}.card .bd p{color:#567;font-size:14px}.card .go{color:#f26d00;font-weight:bold}
+.g1{background:linear-gradient(135deg,#1a0b2e,#7b1e5a)}.g2{background:linear-gradient(135deg,#062a52,#0d7ab8)}.g3{background:linear-gradient(135deg,#3a0d0d,#c0392b)}.g4{background:linear-gradient(135deg,#0b2e1f,#1e8a5a)}.g5{background:linear-gradient(135deg,#2e1a0b,#d98a1e)}
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-top:8px}
+.panel{background:#fff;border-radius:12px;padding:18px;box-shadow:0 2px 10px rgba(0,40,80,.10)}
+.panel h3{color:#0d5aa6;margin-bottom:12px}
+.src{display:inline-block;background:#eef4fb;color:#0d5aa6;font-weight:bold;font-size:12px;padding:3px 9px;border-radius:12px;margin-bottom:6px}
+.note{padding:12px 0;border-bottom:1px solid #e6edf5}.note:last-child{border:0}
+.note a{font-weight:bold;font-size:17px;line-height:1.35}.note a:hover{color:#f26d00}
+.note .meta{color:#89a;font-size:13px;margin-top:4px}
+.big a{font-size:24px}
+.clima{font-size:34px;font-weight:bold;color:#0d5aa6}
+.serv{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:30px}
+.serv div{background:#0a3a6e;color:#fff;border-radius:12px;padding:20px;text-align:center}
+.serv strong{display:block;font-size:18px;margin-bottom:6px}.serv p{color:#cfe3f5;font-size:14px}
+footer{background:#062a52;color:#cfe3f5;text-align:center;padding:26px 16px;margin-top:10px}
+footer img{max-width:300px}footer a{color:#ffb25e}
+.join{text-align:center;color:#789;font-size:14px;margin:14px 0 4px}.join a{color:#f26d00;font-weight:bold}
+@media(max-width:760px){.grid,.banners{grid-template-columns:1fr}h2.sec{font-size:24px}}
 </style></head><body>
-<div class="topbar"><div><span>Portales de México · El portal que regresó</span><span><a class="" href="../ixtapa/">Ixtapa</a><a class="" href="../acapulco/">Acapulco</a><a class="on" href="../lzc/">Lázaro Cárdenas</a></span></div></div>
-<header><img class="logo" src="../assets/logos/portal-lzc.png" alt="Portal LZC"><p>Conectamos personas, negocios e información · Lázaro Cárdenas</p></header>
-<nav><div><a href="#sociales">Sociales y bares</a><a href="#noticias">Noticias</a><a href="#eventos">Eventos</a><a href="#clima">Clima</a><a href="https://www.lynk.directory/">Directorio LYNK</a><a href="#anunciate">Anúnciate</a></div></nav>
+<nav><div class="wrap nav"><b>PORTAL LZC · EL PORTAL DE LÁZARO CÁRDENAS</b><a href="#sociales">Sociales Antros</a><a href="#noticias">Noticias</a><a href="#clima">Clima</a><a href="https://www.lynk.directory/">Directorio de negocios</a><span class="sp"></span><a href="../">Portales de México</a><a href="../ixtapa/">Ixtapa</a><a href="../acapulco/">Acapulco</a><a href="../lzc/">LZC</a></div></nav>
+<header class="hero"><img src="../assets/logos/portal-lzc.png" alt="Portal LZC · El Portal de Lázaro Cárdenas"><p>Conectamos personas, negocios e información</p></header>
+<div class="wrap banners"><a class="banner b1" href="https://www.lynk.directory/"><small>LYNK · DIRECTORIO DE NEGOCIOS</small><strong>Coloca tu negocio donde lo estarán buscando</strong></a><div class="banner b2"><small>PUBLICIDAD</small><span>Espacio publicitario</span></div></div>
 <main class="wrap">
-<section class="bares" id="sociales"><span class="tag">SOCIALES · BARES · ANTROS · DISCOTECAS</span>
-<h1>La noche de Lázaro Cárdenas <span>empieza aquí</span></h1>
-<p class="sub">Como en los tiempos del portal: cada bar y antro con su propia página, su logo, sus fotos y su gente. Los espacios fundadores están abiertos.</p>
-<div class="grid g3">
-<div class="barcard"><span class="tag">GRATIS</span><h3>Tu bar en el portal</h3><p>Logo, dirección, horario, reseña, mapa con ubicación, tu página de Facebook incrustada y galería de 10 fotos.</p><a class="btn" href="https://wa.me/527551049666?text=Quiero%20la%20landing%20gratis%20de%20mi%20bar%20en%20Portal%20LZC">Registrar mi bar gratis</a></div>
-<div class="barcard"><span class="tag">MÓDULOS PAGADOS</span><h3>Promociona y reserva</h3><p>Flyers de eventos y promociones, galería de 50 fotos y reservaciones en línea avisadas por WhatsApp y correo.</p><a class="btn ghost" href="https://wa.me/527551049666?text=Quiero%20los%20m%C3%B3dulos%20pagados%20para%20mi%20bar%20en%20Portal%20LZC">Activar módulos</a></div>
-<div class="barcard"><span class="tag">SOCIALES</span><h3>Galerías del fin de semana</h3><p>Las fotos de la noche, bar por bar, como siempre. ¿Tienes un bar o cubres eventos? Este espacio es tuyo.</p><a class="btn ghost" href="https://wa.me/527551049666?text=Quiero%20publicar%20sociales%20en%20Portal%20LZC">Publicar sociales</a></div>
-</div></section>
-<div class="banner lynk"><h2>¿Buscas un negocio en Lázaro Cárdenas? Entra a <b>LYNK</b></h2><p>Directorio y mapa de negocios: toca, pide a domicilio y escribe directo al negocio.</p><a class="btn" href="https://www.lynk.directory/">www.lynk.directory</a></div>
-<h2 class="sec" id="noticias">Noticias de relevancia</h2><p class="sub">Titular y resumen aquí; la nota completa en su fuente original, como Google News.</p>
-<div class="news"><a class="ncard" href="https://www.alertaciudad.com.mx/prensa-digital/medio/gente-del-balsas" target="_blank" rel="noopener"><div class="thumb">L</div><div class="body"><div class="src">LOCAL · Gente del Balsas</div><h3>Lo más reciente de Lázaro Cárdenas</h3><p class="mut">La nota completa vive en su fuente original. Toca y léela directo con quien la publicó.</p><b>Leer en la fuente →</b></div></a><a class="ncard" href="https://www.alertaciudad.com.mx/prensa-digital/medio/gente-del-balsas" target="_blank" rel="noopener"><div class="thumb">L</div><div class="body"><div class="src">PUERTO · Gente del Balsas</div><h3>Puerto, industria y vida de la ciudad</h3><p class="mut">Información de la ciudad enlazada a su medio nativo, sin copiar notas.</p><b>Leer en la fuente →</b></div></a><a class="ncard" href="https://www.alertaciudad.com.mx/prensa-digital/medio/gente-del-balsas" target="_blank" rel="noopener"><div class="thumb">L</div><div class="body"><div class="src">CIUDAD · Gente del Balsas</div><h3>Lo que está pasando hoy en LZC</h3><p class="mut">Relevancia local desde la fuente; el portal te lleva directo a la nota.</p><b>Leer en la fuente →</b></div></a></div>
-<div class="adsense"><div><b>Espacio publicitario</b><br>Google AdSense · tu anuncio puede estar aquí</div></div>
-<div class="grid g2">
-<section class="card" id="clima"><h3>Clima en vivo · Lázaro Cárdenas</h3><div id="temp">--°C</div><p class="mut" id="clima-txt">Cargando clima…</p></section>
-<section class="card" id="eventos"><h3>Eventos de la ciudad</h3><p class="mut">Conciertos, fiestas, deportes y vida social de Lázaro Cárdenas. Publica tu evento y llega a toda la ciudad.</p><a class="btn blue" href="https://wa.me/527551049666?text=Quiero%20publicar%20un%20evento%20en%20Portal%20LZC">Publicar mi evento</a></section>
-</div>
-<h2 class="sec">Directorio y negocios</h2><p class="sub">El portal concentra la ciudad; LYNK pone cada negocio en el mapa.</p>
-<div class="grid g3">
-<div class="card"><h3>Comida a domicilio</h3><p class="mut">Menú, carrito y comanda directo al WhatsApp del negocio, sin comisiones de plataforma.</p><a href="https://www.lynk.directory/"><b>Ver en LYNK →</b></a></div>
-<div class="card"><h3>Servicios en tu casa</h3><p class="mut">Taller de motos, llantas, lavado, plomería y más, hasta donde estás.</p><a href="https://www.lynk.directory/"><b>Ver en LYNK →</b></a></div>
-<div class="card"><h3>Tu negocio en el mapa</h3><p class="mut">Alta gratuita en el directorio y herramientas de venta para crecer.</p><a href="https://www.lynk.directory/"><b>Dar de alta →</b></a></div>
-</div>
-<div class="adsense"><div><b>Espacio publicitario</b><br>Google AdSense · banner de la ciudad</div></div>
-<div class="banner tracce" id="anunciate"><h2>Anúnciate en Portal LZC</h2><p>Banners, landing de tu negocio y presencia en todo el ecosistema LYNK + Portales de México.</p><a class="btn" href="https://wa.me/527551049666?text=Quiero%20anunciarme%20en%20Portal%20LZC">WhatsApp 755 104 9666</a></div>
+<h2 class="sec" id="sociales">Sociales Antros</h2>
+<div class="cards"><div class="card"><div class="ph g1">Sociales · Antros</div><div class="bd"><p>📍 Lázaro Cárdenas</p><p class="go">Próximamente</p></div></div><div class="card"><div class="ph g2">Sociales · Antros</div><div class="bd"><p>📍 Lázaro Cárdenas</p><p class="go">Próximamente</p></div></div><div class="card"><div class="ph g3">Sociales · Antros</div><div class="bd"><p>📍 Lázaro Cárdenas</p><p class="go">Próximamente</p></div></div><div class="card"><div class="ph g4">Sociales · Antros</div><div class="bd"><p>📍 Lázaro Cárdenas</p><p class="go">Próximamente</p></div></div><div class="card"><div class="ph g5">Sociales · Antros</div><div class="bd"><p>📍 Lázaro Cárdenas</p><p class="go">Próximamente</p></div></div></div>
+<p class="join">¿Tienes bar o antro en Lázaro Cárdenas? <a href="https://wa.me/527551049666?text=Quiero%20integrar%20mi%20bar%20al%20portal">Escríbenos por WhatsApp</a></p>
+<div class="grid" id="noticias">
+<section class="panel"><h3>Noticias destacadas ›</h3><div id="destacadas"><div class="note big"><span class="src">Gente del Balsas</span><br><a href="https://gentedelbalsas.mx/2026/12/17/de-moscu-a-lc-en-dos-ruedas-rafael-zarco-recibe-al-trotamundos-ruso-roman-nazarov/" target="_blank" rel="noopener">DE MOSCÚ A LC EN DOS RUEDAS: RAFAEL ZARCO RECIBE AL TROTAMUNDOS RUSO ROMÁN NAZAROV</a><div class="meta">2026-12-17 · Leer en la fuente original ↗</div></div><div class="note"><span class="src">Gente del Balsas</span><br><a href="https://gentedelbalsas.mx/2026/12/17/marina-fortalece-sus-capacidades-para-salvaguardar-la-vida-humana-en-la-mar/" target="_blank" rel="noopener">Marina fortalece sus capacidades para salvaguardar la vida humana en la mar</a><div class="meta">2026-12-17 · Leer en la fuente original ↗</div></div><div class="note"><span class="src">Gente del Balsas</span><br><a href="https://gentedelbalsas.mx/2026/12/17/torres-pina-encabeza-preferencias-electorales-rumbo-a-la-gubernatura-de-michoacan-confirma-el-heraldo/" target="_blank" rel="noopener">Torres Piña encabeza preferencias electorales rumbo a la gubernatura de Michoacán, confirma El Heraldo</a><div class="meta">2026-12-17 · Leer en la fuente original ↗</div></div><div class="note"><span class="src">Gente del Balsas</span><br><a href="https://gentedelbalsas.mx/2026/12/17/rosalinda-savala-diaz-fortalece-el-dialogo-con-representantes-de-comunidades-de-la-sierra-costa-de-lc/" target="_blank" rel="noopener">Rosalinda Savala Díaz fortalece el diálogo con representantes de comunidades de la Sierra-Costa de LC</a><div class="meta">2026-12-17 · Leer en la fuente original ↗</div></div><div class="note"><span class="src">Gente del Balsas</span><br><a href="https://gentedelbalsas.mx/2026/12/17/fortalece-iem-funcionamiento-de-consejos-distritales-y-municipales/" target="_blank" rel="noopener">Fortalece IEM funcionamiento de consejos distritales y municipales</a><div class="meta">2026-12-17 · Leer en la fuente original ↗</div></div><div class="note"><span class="src">Gente del Balsas</span><br><a href="https://gentedelbalsas.mx/2026/12/17/las-enfermedades-no-vacacionan-inemec/" target="_blank" rel="noopener">Las enfermedades no vacacionan: INEMEC</a><div class="meta">2026-12-17 · Leer en la fuente original ↗</div></div></div></section>
+<aside>
+<section class="panel" id="clima"><h3>Clima · Lázaro Cárdenas</h3><div class="clima" id="temp">—°C</div><p id="clima-txt">Cargando clima en vivo…</p></section>
+<section class="panel" style="margin-top:18px"><h3>Noticias locales ›</h3><div id="locales"><div class="note"><span class="src">Gente del Balsas</span><br><a href="https://gentedelbalsas.mx/2026/12/17/de-moscu-a-lc-en-dos-ruedas-rafael-zarco-recibe-al-trotamundos-ruso-roman-nazarov/" target="_blank" rel="noopener">DE MOSCÚ A LC EN DOS RUEDAS: RAFAEL ZARCO RECIBE AL TROTAMUNDOS RUSO ROMÁN NAZAROV</a><div class="meta">2026-12-17 · Leer en la fuente original ↗</div></div><div class="note"><span class="src">Gente del Balsas</span><br><a href="https://gentedelbalsas.mx/2026/12/17/marina-fortalece-sus-capacidades-para-salvaguardar-la-vida-humana-en-la-mar/" target="_blank" rel="noopener">Marina fortalece sus capacidades para salvaguardar la vida humana en la mar</a><div class="meta">2026-12-17 · Leer en la fuente original ↗</div></div><div class="note"><span class="src">Gente del Balsas</span><br><a href="https://gentedelbalsas.mx/2026/12/17/torres-pina-encabeza-preferencias-electorales-rumbo-a-la-gubernatura-de-michoacan-confirma-el-heraldo/" target="_blank" rel="noopener">Torres Piña encabeza preferencias electorales rumbo a la gubernatura de Michoacán, confirma El Heraldo</a><div class="meta">2026-12-17 · Leer en la fuente original ↗</div></div><div class="note"><span class="src">Gente del Balsas</span><br><a href="https://gentedelbalsas.mx/2026/12/17/rosalinda-savala-diaz-fortalece-el-dialogo-con-representantes-de-comunidades-de-la-sierra-costa-de-lc/" target="_blank" rel="noopener">Rosalinda Savala Díaz fortalece el diálogo con representantes de comunidades de la Sierra-Costa de LC</a><div class="meta">2026-12-17 · Leer en la fuente original ↗</div></div><div class="note"><span class="src">Gente del Balsas</span><br><a href="https://gentedelbalsas.mx/2026/12/17/fortalece-iem-funcionamiento-de-consejos-distritales-y-municipales/" target="_blank" rel="noopener">Fortalece IEM funcionamiento de consejos distritales y municipales</a><div class="meta">2026-12-17 · Leer en la fuente original ↗</div></div><div class="note"><span class="src">Gente del Balsas</span><br><a href="https://gentedelbalsas.mx/2026/12/17/las-enfermedades-no-vacacionan-inemec/" target="_blank" rel="noopener">Las enfermedades no vacacionan: INEMEC</a><div class="meta">2026-12-17 · Leer en la fuente original ↗</div></div></div></section>
+</aside></div>
+<div class="banners"><a class="banner b1" href="https://www.traccevirtuale.com/"><small>TRACCE VIRTUALE</small><strong>Tu negocio en línea, sin complicarte</strong></a><div class="banner b2"><small>PUBLICIDAD</small><span>Espacio publicitario</span></div></div>
+<h2 class="sec">Servicios</h2>
+<div class="serv"><div><strong>Directorio LYNK</strong><p>Negocios, mapa y WhatsApp directo</p></div><div><strong>Sociales y antros</strong><p>Los lugares de Lázaro Cárdenas</p></div><div><strong>Noticias al momento</strong><p>De las fuentes oficiales de la ciudad</p></div><div><strong>Clima en vivo</strong><p>Antes de salir, revísalo aquí</p></div></div>
 </main>
-<footer><img src="../assets/logos/portales-de-mexico.png" alt="Portales de México">
-<p><a href="../ixtapa/">Portal de Ixtapa</a> · <a href="../acapulco/">Portal de Acapulco</a> · <a href="../lzc/">Portal LZC</a></p>
-<p><a href="https://www.lynk.directory/">www.lynk.directory</a> · <a href="https://www.traccevirtuale.com/">www.traccevirtuale.com</a></p>
-<p>Una red de portales en todo México · TRACCE VIRTUALE</p></footer>
-<a class="wa" href="https://wa.me/527551049666">WhatsApp</a>
-<script>fetch("https://api.open-meteo.com/v1/forecast?latitude=17.96&longitude=-102.2&current=temperature_2m,relative_humidity_2m,weather_code&timezone=America%2FMexico_City").then(r=>r.json()).then(d=>{document.getElementById("temp").textContent=Math.round(d.current.temperature_2m)+"°C";document.getElementById("clima-txt").textContent="Humedad "+d.current.relative_humidity_2m+"% · actualizado en vivo";}).catch(()=>{document.getElementById("clima-txt").textContent="Clima no disponible por ahora";});</script>
-</body></html>
+<footer><img src="../assets/logos/portales-de-mexico.png" alt="Portales de México"><p>Una red de portales en todo México · <a href="https://www.lynk.directory/">www.lynk.directory</a> · <a href="https://www.traccevirtuale.com/">www.traccevirtuale.com</a></p></footer>
+<script>
+fetch('../noticias.json').then(r=>r.json()).then(d=>{const rows=(d.cities||{})['lzc']||[];if(!rows.length)return;
+const fmt=(r,big)=>'<div class="note'+(big?' big':'')+'"><span class="src">'+r.source+'</span><br><a href="'+r.url+'" target="_blank" rel="noopener">'+r.title+'</a><div class="meta">'+(r.date||'').slice(0,10)+' · Leer en la fuente original ↗</div></div>';
+document.getElementById('destacadas').innerHTML=rows.map((r,i)=>fmt(r,i===0)).join('');
+document.getElementById('locales').innerHTML=rows.map(r=>fmt(r,false)).join('');}).catch(()=>{});
+fetch('https://api.open-meteo.com/v1/forecast?latitude=17.96&longitude=-102.2&current=temperature_2m,relative_humidity_2m&timezone=America%2FMexico_City').then(r=>r.json()).then(d=>{document.getElementById('temp').textContent=Math.round(d.current.temperature_2m)+'°C';document.getElementById('clima-txt').textContent='Humedad '+d.current.relative_humidity_2m+'% · Lázaro Cárdenas';}).catch(()=>{});
+</script></body></html>
