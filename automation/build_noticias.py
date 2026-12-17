@@ -10,11 +10,16 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 FEEDS = [
-    ("ixtapa", "Despertar de la Costa", "https://despertardelacosta.net/feed/"),
-    ("ixtapa", "Quadratín Guerrero", "https://guerrero.quadratin.com.mx/feed/"),
-    ("acapulco", "El Sol de Acapulco", "https://www.elsoldeacapulco.com.mx/rss.xml"),
-    ("acapulco", "Quadratín Guerrero", "https://guerrero.quadratin.com.mx/feed/"),
-    ("lzc", "Gente del Balsas", "https://gentedelbalsas.mx/feed/"),
+    # Ixtapa-Zihuatanejo: medio local + estatal filtrado a la ciudad
+    ("ixtapa", "Despertar de la Costa", "https://despertardelacosta.net/feed/", None),
+    ("ixtapa", "Quadratín Guerrero", "https://guerrero.quadratin.com.mx/feed/", ("ixtapa", "zihuatanejo")),
+    # Acapulco: El Sol + El Sur + estatal filtrado a la ciudad
+    ("acapulco", "El Sol de Acapulco", "https://www.elsoldeacapulco.com.mx/rss.xml", ("acapulco",)),
+    # El Sur de Acapulco: su RSS responde 403 al lector; va como embed Facebook
+    ("acapulco", "Quadratín Guerrero", "https://guerrero.quadratin.com.mx/feed/", ("acapulco",)),
+    # Lazaro Cardenas: Gente del Balsas + Paco Rivera Noticias
+    ("lzc", "Gente del Balsas", "https://gentedelbalsas.mx/feed/", None),
+    ("lzc", "Paco Rivera Noticias", "https://pacoriveranoticias.com/feed/", None),
 ]
 MAX_PER_CITY = 8
 UA = {"User-Agent": "Mozilla/5.0 (compatible; PortalesMX/1.0; +https://www.elportal.digital)"}
@@ -60,14 +65,16 @@ def when(s):
         return None
 
 out = {"generated_at": datetime.now(timezone.utc).isoformat(), "cities": {}}
-for city, name, url in FEEDS:
+for city, name, url, keys in FEEDS:
     rows = []
     try:
         raw = fetch(url)
-        for block in re.findall(r"<item>(.*?)</item>", raw, re.S):
+        for block in re.findall(r"<item>(.*?)</item>", raw, re.S)[:100]:
             g = lambda t: (re.search(rf"<{t}>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</{t}>", block, re.S) or [None, ""])[1]
             title, link = txt(g("title")), txt(g("link"))
             if not title or not link.startswith("http"):
+                continue
+            if keys and not any(k in (title + " " + txt(g("description"))).lower() for k in keys):
                 continue
             summary = first_para(block)
             if len(summary) > 340:
