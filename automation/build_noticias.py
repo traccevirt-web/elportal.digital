@@ -10,17 +10,11 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 FEEDS = [
-    # Ixtapa-Zihuatanejo: medio local + estatal filtrado a la ciudad
-    ("ixtapa", "Despertar de la Costa", "https://despertardelacosta.net/feed/", None),
-    ("ixtapa", "Quadratín Guerrero", "https://guerrero.quadratin.com.mx/feed/", ("ixtapa", "zihuatanejo")),
-    # Acapulco: El Sol + El Sur + estatal filtrado a la ciudad
-    # Ojo: /rss.xml devuelve la edicion El Sol de Mexico; la de Acapulco es /rss
-    ("acapulco", "El Sol de Acapulco", "https://www.elsoldeacapulco.com.mx/rss", ("acapulco", "local")),
-    # El Sur de Acapulco: su RSS responde 403 al lector; va como embed Facebook
-    ("acapulco", "Quadratín Guerrero", "https://guerrero.quadratin.com.mx/feed/", ("acapulco",)),
-    # Lazaro Cardenas: Gente del Balsas + Paco Rivera Noticias
-    ("lzc", "Gente del Balsas", "https://gentedelbalsas.mx/feed/", None),
-    ("lzc", "Paco Rivera Noticias", "https://pacoriveranoticias.com/feed/", None),
+    ("ixtapa", "Despertar de la Costa", "https://despertardelacosta.net/feed/"),
+    ("ixtapa", "Quadratín Guerrero", "https://guerrero.quadratin.com.mx/category/zihuatanejo/feed/"),
+    ("acapulco", "Quadratín Guerrero", "https://guerrero.quadratin.com.mx/category/acapulco/feed/"),
+    ("lzc", "Gente del Balsas", "https://gentedelbalsas.mx/feed/"),
+    ("lzc", "FR Noticias", "https://pacoriveranoticias.com/feed/"),
 ]
 MAX_PER_CITY = 8
 UA = {"User-Agent": "Mozilla/5.0 (compatible; PortalesMX/1.0; +https://www.elportal.digital)"}
@@ -57,17 +51,6 @@ def image_of(block, link):
             return html.unescape(m.group(1))
     except Exception as e:
         print("OG sin imagen", link[:70], e)
-    # WordPress sin og:image (Paco Rivera): foto destacada via REST API
-    try:
-        from urllib.parse import urlparse
-        p = urlparse(link)
-        slug = p.path.rstrip("/").rsplit("/", 1)[-1]
-        api = f"{p.scheme}://{p.netloc}/wp-json/wp/v2/posts?slug={slug}&_embed=1"
-        posts = json.loads(fetch(api, timeout=20))
-        media = posts[0]["_embedded"]["wp:featuredmedia"][0]
-        return media.get("source_url", "")
-    except Exception as e:
-        print("WP sin imagen", link[:70], e)
     return ""
 
 def when(s):
@@ -77,25 +60,14 @@ def when(s):
         return None
 
 out = {"generated_at": datetime.now(timezone.utc).isoformat(), "cities": {}}
-for city, name, url, keys in FEEDS:
+for city, name, url in FEEDS:
     rows = []
     try:
-        # Feeds WordPress dan 10 notas por pagina; con filtro de ciudad
-        # (Quadratin estatal) hay que paginar o la ciudad queda en 0-3.
-        pages = [url] + [f"{url}?paged={n}" for n in range(2, 6)] \
-            if keys and url.endswith("/feed/") else [url]
-        blocks = []
-        for page_url in pages:
-            blocks += re.findall(r"<item>(.*?)</item>", fetch(page_url), re.S)
-            if len(blocks) >= 100:
-                break
-        for block in blocks[:100]:
+        raw = fetch(url)
+        for block in re.findall(r"<item>(.*?)</item>", raw, re.S):
             g = lambda t: (re.search(rf"<{t}>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</{t}>", block, re.S) or [None, ""])[1]
             title, link = txt(g("title")), txt(g("link"))
             if not title or not link.startswith("http"):
-                continue
-            cats = " ".join(re.findall(r"<category>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</category>", block, re.S))
-            if keys and not any(k in (title + " " + txt(g("description")) + " " + cats).lower() for k in keys):
                 continue
             summary = first_para(block)
             if len(summary) > 340:
@@ -123,6 +95,12 @@ for city in out["cities"]:
                     seen.add(r["url"]); merged.append(r)
     out["cities"][city] = merged[:8]
 
+try:
+    prev=json.load(open("noticias.json",encoding="utf-8"))
+    for city,rows in prev.get("cities",{}).items():
+        if not out["cities"].get(city) and rows:
+            out["cities"][city]=rows; print("CONSERVA",city,len(rows))
+except Exception: pass
 with open("noticias.json", "w", encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False, indent=1)
 print("OK noticias.json")
