@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:10:30.567585+00:00",
+ "generated_at": "2026-12-24T06:10:00.466704+00:00",
  "cities": {
   "ixtapa": [
    {
@@ -60,6 +60,14 @@
    }
   ],
   "acapulco": [
+   {
+    "title": "Concluye operativo en el Cereso de Acapulco; inicia etapa de limpieza y recuperación de espacios",
+    "url": "https://enterado.mx/2026/12/23/concluye-operativo-en-el-cereso-de-acapulco-inicia-etapa-de-limpieza-y-recuperacion-de-espacios/",
+    "source": "Enterado",
+    "date": "2026-12-24T02:38:38+00:00",
+    "image": "https://enterado.mx/wp-content/uploads/2026/12/4ec40696-49e2-43f5-9087-f6dbbcd088af-678x381.jpeg",
+    "summary": "Autoridades estatales y federales realizaron un recorrido de supervisión con el que concluyó la primera etapa de la intervención interinstitucional en el Centro de Reinserción Social de Acapulco, y da paso a los trabajos de limpieza y retiro de objetos de riesgo."
+   },
    {
     "title": "Analizan de nuevo agua en playas de Acapulco tras resultado negativo",
     "url": "https://suracapulco.mx/analizan-de-nuevo-agua-en-playas-de-acapulco-tras-resultado-negativo/",
@@ -139,7 +147,7 @@
     "url": "https://gentedelbalsas.mx/2026/12/22/buscara-cruz-roja-lc-concretar-primera-ambulancia-de-terapia-intensiva-para-2027/",
     "source": "Gente del Balsas",
     "date": "2026-12-22T06:03:23+00:00",
-    "image": "",
+    "image": "https://gentedelbalsas.mx/wp-content/uploads/2026/12/pagina1a22.jpg",
     "summary": "La Delegación Local de la Cruz Roja Mexicana en Lázaro Cárdenas está cerrando este 2026 con resultados positivos en infraestructura, participación ciudadana y capacidad de respuesta. Sin embargo, el reto principal para el inicio de 2027 es cristalizar un proyecto clave para la salud regional: la adquisición de la primera ambulancia de…"
    },
    {
@@ -147,32 +155,24 @@
     "url": "https://gentedelbalsas.mx/2026/12/22/marina-fortalece-los-lazos-de-cercania-con-la-sociedad/",
     "source": "Gente del Balsas",
     "date": "2026-12-22T06:03:18+00:00",
-    "image": "",
+    "image": "https://gentedelbalsas.mx/wp-content/uploads/2026/12/pagina1b22.jpg",
     "summary": "La Secretaría de Marina, a través de la Armada de México, por conducto de la Décima Sexta Zona Naval, informa que personal naval participó en la Carrera Navideña 2026, realizada en el municipio de Lázaro Cárdenas, Michoacán, con el propósito de fomentar la actividad física, la sana convivencia y el fortalecimiento de los vínculos de…"
    },
    {
-    "title": "Abren 8 kilómetros de 4 carriles en la autopista Siglo XXI entre Taretan y Tomendán",
-    "url": "https://gentedelbalsas.mx/2026/12/22/abren-8-kilometros-de-4-carriles-en-la-autopista-siglo-xxi-entre-taretan-y-tomendan/",
-    "source": "Gente del Balsas",
-    "date": "2026-12-22T06:03:13+00:00",
-    "image": "https://gentedelbalsas.mx/wp-content/uploads/2026/12/pagina1c22.jpg",
-    "summary": "Morelia, Michoacán, 21 de diciembre de 2026.- Avanzan las obras de ampliación de la autopista Siglo XXI con la apertura de ocho kilómetros entre Tarétan y Tomendán. Esta vía dará servicio a más de 12 mil 200 vehículos diarios, informó el secretario de Comunicaciones y Obras Públicas, Rogelio Zarazúa Sánchez."
+    "title": "Mejora conectividad con Puerto LC; más carretera de 4 carriles de la Siglo XXI",
+    "url": "https://pacoriveranoticias.com/2026/12/21/mejora-conectividad-con-puerto-lc-mas-carretera-de-4-carriles-de-la-siglo-xxi/",
+    "source": "FR Noticias",
+    "date": "2026-12-22T03:59:21+00:00",
+    "image": "",
+    "summary": "Morelia, Michoacán.- Avanzan las obras de ampliación de la autopista Siglo XXI con la apertura de ocho kilómetros entre Tarétan y Tomendán. Esta vía dará servicio a más de 12 mil 200 vehículos diarios, informó el secretario de Comunicaciones y Obras Públicas, Rogelio Zarazúa Sánchez."
    },
    {
-    "title": "Pequeñas y medianas empresas, fundamentales para el desarrollo de Michoacán: Torres Piña",
-    "url": "https://gentedelbalsas.mx/2026/12/22/pequenas-y-medianas-empresas-fundamentales-para-el-desarrollo-de-michoacan-torres-pina/",
-    "source": "Gente del Balsas",
-    "date": "2026-12-22T06:03:08+00:00",
+    "title": "Innovación y tradición: inauguran nuevo concepto de carnicería boutique BN Market",
+    "url": "https://pacoriveranoticias.com/2026/12/20/innovacion-y-tradicion-inauguran-nuevo-concepto-de-carniceria-boutique-bn-market/",
+    "source": "FR Noticias",
+    "date": "2026-12-21T05:16:36+00:00",
     "image": "",
-    "summary": "Morelia, Michoacán. 21 de diciembre de 2026.- El coordinador estatal de la Defensa de la Cuarta Transformación, Carlos Torres Piña, destacó que una de las principales conclusiones de los encuentros ciudadanos y las reuniones con sectores productivos es la necesidad de fortalecer a las pequeñas y medianas empresas como generadoras de…"
-   },
-   {
-    "title": "Celebra Reyes Galindo que la unidad en la 4T haya prevalecido por el bien de Michoacán",
-    "url": "https://gentedelbalsas.mx/2026/12/22/celebra-reyes-galindo-que-la-unidad-en-la-4t-haya-prevalecido-por-el-bien-de-michoacan/",
-    "source": "Gente del Balsas",
-    "date": "2026-12-22T06:03:03+00:00",
-    "image": "",
-    "summary": "Morelia, Michoacán, 21 de diciembre de 2026.- “Ante los embates del divisionismo, las y los michoacanos han sabido privilegiar la unidad. Por el bienestar de todas y todos, la Cuarta Transformación ha impulsado el trabajo de la mano del pueblo”, expuso Reyes Galindo Pedraza, coordinador parlamentario del Partido del Trabajo en el…"
+    "summary": "Lázaro Cárdenas, Michoacán. — En un esfuerzo por modernizar el comercio local sin sacrificar el trato cercano ni las raíces del oficio, el empresario Benjamín Nava Sánchez inauguró oficialmente el nuevo concepto de carnicería boutique en su establecimiento BN Market , ubicado en la calle Allende número 42, en la colonia Centro de esta…"
    }
   ]
  }
