@@ -1,7 +1,39 @@
 {
- "generated_at": "2026-12-24T12:12:03.058639+00:00",
+ "generated_at": "2026-12-25T12:11:48.069431+00:00",
  "cities": {
   "ixtapa": [
+   {
+    "title": "Motociclista lesionado tras chocar contra taxi en Agua de Correa",
+    "url": "https://www.meganoticias.mx/cdmx/noticia/motociclista-lesionado-tras-chocar-contra-taxi-en-agua-de-correa/801336",
+    "source": "Meganoticias",
+    "date": "2026-12-25T04:04:33+00:00",
+    "image": "https://www.meganoticias.mx/uploads/noticias/motociclista-lesionado-tras-chocar-contra-taxi-en-agua-de-correa-801336.jpg",
+    "summary": "Un motociclista resultó lesionado la noche de este jueves tras chocar por alcance contra un taxi sobre la carretera federal Acapulco-Zihuatanejo, a escasos metros del retén de seguridad ubicado a la altura de la colonia Agua de Correa, en Zihuatanejo."
+   },
+   {
+    "title": "Protección Civil despliega unidades de atención en el mirador de Ixtapa y Playa Linda",
+    "url": "https://www.monitorguerrerense.mx/2026/12/la-secretaria-de-gestion-integral-de_01455547962.html",
+    "source": "Monitor Guerrerense",
+    "date": "2026-12-24T21:40:00+00:00",
+    "image": "",
+    "summary": "Como parte de las acciones de prevención, orientación y atención a emergencias durante esta temporada vacacional, personal de Protección Civil Guerrero desplegó unidades de atención en el mirador de Ixtapa y Playa Linda, en el municipio de Zihuatanejo."
+   },
+   {
+    "title": "Precio de la gasolina hoy en Ixtapa-Zihuatanejo: Magna desde 23.75 pesos",
+    "url": "https://www.aztecaguerrero.com/noticias/precios-de-la-gasolina-en-guerrero-hoy-jueves-24-de-diciembre-por-municipio/",
+    "source": "Azteca Guerrero",
+    "date": "2026-12-24T18:03:40+00:00",
+    "image": "https://tvazteca-guerrero-prod.web.arc-cdn.net/resizer/v2/J4R4JKZP75BFLJEH74OCXQBWR4.jpg?smart=true&auth=1d0a2cd1f8107fb51da5fffd28f761a3578b1d05c87137345aa7c3ecb3892395&width=1200&height=630",
+    "summary": "Para este jueves 24 de diciembre, en Ixtapa-Zihuatanejo la Magna se reporta entre 23.75 y 23.99 pesos por litro, la Premium entre 28.28 y 28.98 y el diésel entre 27.00 y 28.69, según precios reportados ante la Comisión Nacional de Energía."
+   },
+   {
+    "title": "Rescatan en Zihuatanejo a una persona privada de la libertad; dos detenidos",
+    "url": "https://balancediario.com/2026/12/23/liberan-a-dos-victimas-de-secuestro-en-guerrero-y-zacatecas/",
+    "source": "Balance Diario",
+    "date": "2026-12-24T01:06:51+00:00",
+    "image": "https://balancediario.com/wp-content/uploads/2026/12/Nacionales-foto-03.png",
+    "summary": "En Zihuatanejo de Azueta, fuerzas federales y estatales rescataron a una persona privada de la libertad, detuvieron a dos presuntos secuestradores y aseguraron dinero en efectivo, informó el Gabinete de Seguridad."
+   },
    {
     "title": "Aseguradora no cubre gastos de turistas en Ixtapa",
     "url": "https://guerrero.quadratin.com.mx/aseguradora-no-cubre-gastos-de-turistas-lesionados-en-ixtapa-denuncian/",
@@ -9,22 +41,6 @@
     "date": "2026-12-23T20:04:00+00:00",
     "image": "https://guerrero.quadratin.com.mx/www/wp-content/uploads/2026/12/accidenteurvanixtapa.png",
     "summary": "Turistas de San Luis Potosí lesionados durante la volcadura de una Urvan del transporte público en Ixtapa denunciaron que ellos han tenido que cubrir sus gastos médicos, debido a que el conductor y la compañía aseguradora no se han hecho responsables."
-   },
-   {
-    "title": "Cierre total en la autopista Siglo XXI por volcadura de tractocamión rumbo a la costa",
-    "url": "https://michoacaninforma.com/cierre-siglo-xxi-volcadura-las-canas-feliciano/",
-    "source": "Michoacán Informa",
-    "date": "2026-12-24T00:42:45+00:00",
-    "image": "",
-    "summary": "La circulación en la autopista Siglo XXI quedó cerrada en su totalidad la tarde del miércoles 23 de diciembre por la volcadura de un tractocamión en el tramo Las Cañas–Feliciano, en La Unión, Guerrero. Quienes viajen hacia Lázaro Cárdenas o Ixtapa-Zihuatanejo deben anticipar traslados y considerar retrasos; no se reportaron lesionados ni hora de reapertura."
-   },
-   {
-    "title": "Motociclista lesionado al chocar contra camioneta en la colonia Vicente Guerrero",
-    "url": "https://www.meganoticias.mx/cdmx/noticia/motociclista-lesionado-al-chocar-contra-camioneta-en-la-colonia-vicente-guerrero/800752",
-    "source": "Meganoticias",
-    "date": "2026-12-23T17:21:00+00:00",
-    "image": "https://www.meganoticias.mx/uploads/noticias/motociclista-lesionado-al-chocar-contra-camioneta-en-la-colonia-vicente-guerrero-800752.jpg",
-    "summary": "Un motociclista resultó lesionado la mañana de este miércoles tras un choque con una camioneta en el cruce de las calles Pedregal y Constitución, en la colonia Vicente Guerrero de Zihuatanejo, a la altura de las instalaciones del sindicato de hoteleros, sección 99."
    },
    {
     "title": "Hallan sin vida en Zihuatanejo al joven de Irapuato desaparecido en Playa Larga",
@@ -49,90 +65,98 @@
     "date": "2026-12-17T19:29:34+00:00",
     "image": "https://despertardelacosta.net/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-9.23.09-PM.jpeg",
     "summary": "La Bahía de Zihuatanejo recibió este miércoles al crucero de lujo Crystal Serenity, que arribó desde muy temprano con 345 pasajeros y 525 tripulantes, quienes disfrutaron de la belleza natural del destino."
-   },
-   {
-    "title": "Profeco Zihuatanejo, incapaz de resolver quejas del consumidor",
-    "url": "https://despertardelacosta.net/profeco-zihuatanejo-incapaz-de-resolver-quejas-del-consumidor/",
-    "source": "Despertar de la Costa",
-    "date": "2026-12-17T19:28:01+00:00",
-    "image": "https://despertardelacosta.net/wp-content/uploads/2026/12/profeco-zihuatanejo-incapaz-de-resolver-quejas-del-consumidor-17974610330.jpg",
-    "summary": "La Procuraduría Federal del Consumidor (Profeco) mantiene una representación con capacidad operativa limitada en Zihuatanejo al inicio de la temporada vacacional de invierno 2026-2027, debido a que la oficina local recibe inconformidades, pero carece de facultades para resolver conflictos entre consumidores y proveedores de productos…"
-   },
-   {
-    "title": "Marina en coordinación con el Ayuntamiento de Zihuatanejo participa en jornada de limpieza de ecosistemas marinos en Zihuatanejo",
-    "url": "https://despertardelacosta.net/marina-en-coordinacion-con-el-ayuntamiento-de-zihuatanejo-participa-en-jornada-de-limpieza-de-ecosistemas-marinos-en-zihuatanejo/",
-    "source": "Despertar de la Costa",
-    "date": "2026-12-16T20:27:05+00:00",
-    "image": "https://despertardelacosta.net/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-1.32.42-PM.jpeg",
-    "summary": "En Zihuatanejo de Azueta, Gro., la Secretaría de Marina informó que ayer realizó una jornada como parte de CIMARES, la Comisión Intersecretarial para el Manejo Sustentable de Mares y Costas. Por medio de la Armada de México y la Décima Octava Zona Naval, personal naval limpió ecosistemas marinos junto al muelle principal, el canal de…"
    }
   ],
   "acapulco": [
    {
-    "title": "Concluye operativo en el Cereso de Acapulco; inicia etapa de limpieza y recuperación de espacios",
-    "url": "https://enterado.mx/2026/12/23/concluye-operativo-en-el-cereso-de-acapulco-inicia-etapa-de-limpieza-y-recuperacion-de-espacios/",
-    "source": "Enterado",
-    "date": "2026-12-24T02:38:38+00:00",
-    "image": "https://enterado.mx/wp-content/uploads/2026/12/4ec40696-49e2-43f5-9087-f6dbbcd088af-678x381.jpeg",
-    "summary": "Autoridades estatales y federales realizaron un recorrido de supervisión con el que concluyó la primera etapa de la intervención interinstitucional en el Centro de Reinserción Social de Acapulco, y da paso a los trabajos de limpieza y retiro de objetos de riesgo."
+    "title": "Acribillan a un hombre en terminal de camiones de Caleta",
+    "url": "https://lorealdeguerrero.com.mx/acribillan-a-un-hombre-en-terminal-de-camiones-de-caleta/",
+    "source": "Lo Real de Guerrero",
+    "date": "2026-12-25T01:44:07+00:00",
+    "image": "",
+    "summary": "Un hombre fue asesinado a balazos cuando se encontraba en la terminal de camiones con aire acondicionado del fraccionamiento Las Playas, en Acapulco, minutos después de las 17:00 horas de este jueves."
+   },
+   {
+    "title": "Tras disturbios, autorizan ingreso de alimentos por Navidad al penal de Acapulco",
+    "url": "https://www.laplazadiario.com.mx/tras-disturbios-autorizan-ingreso-de-alimentos-por-navidad-al-penal-de-acapulco/",
+    "source": "La Plaza Diario de Acapulco",
+    "date": "2026-12-24T22:48:04+00:00",
+    "image": "",
+    "summary": "A tres días de los disturbios registrados en el penal de Las Cruces, la Secretaría de Seguridad Pública de Guerrero autorizó de manera extraordinaria a familiares de las personas privadas de la libertad el ingreso de alimentos y artículos de higiene personal con motivo de las celebraciones navideñas."
+   },
+   {
+    "title": "Hallan a mujer asesinada con huellas de tortura en Acapulco",
+    "url": "https://anews.mx/policiaca/hallan-a-mujer-asesinada-con-torniquete-y-huellas-de-tortura-en-acapulco/",
+    "source": "anews",
+    "date": "2026-12-24T17:50:35+00:00",
+    "image": "https://cdn.anews.mx/2024/12/POLICIACA-PATRULLA-CINTA-AMARILLA.webp",
+    "summary": "El cuerpo de una mujer fue localizado la noche del miércoles en la colonia Renacimiento, cerca del Hospital Donato G. Alarcón; fue trasladado al Semefo en calidad de desconocida."
+   },
+   {
+    "title": "Detienen a tres personas con media tonelada de heno en Acapulco",
+    "url": "https://www.elbuentono.com.mx/detienen-a-tres-personas-con-media-tonelada-de-heno-en-acapulco/",
+    "source": "El Buen Tono",
+    "date": "2026-12-24T17:16:12+00:00",
+    "image": "https://www.elbuentono.com.mx/wp-content/uploads/2026/12/hn.png",
+    "summary": "Dos hombres y una mujer fueron detenidos por la Policía Estatal en la colonia Paso Limonero al transportar 500 kilogramos de heno sin documentación que acreditara su procedencia legal."
+   },
+   {
+    "title": "Supervisan autoridades dormitorios y áreas de cárcel de Acapulco tras motín",
+    "url": "https://elfaroinformativo.com.mx/2026/12/24/supervisan-autoridades-dormitorios-y-areas-de-carcel-de-acapulco-tras-motin/",
+    "source": "El Faro Informativo",
+    "date": "2026-12-24T15:59:31+00:00",
+    "image": "https://elfaroinformativo.com.mx/wp-content/uploads/2026/12/image-239-1160x700-1.png",
+    "summary": "Autoridades estatales y federales recorrieron el Centro de Reinserción Social de Acapulco para verificar dormitorios y áreas comunes; con ello concluyó la primera etapa de la intervención tras el motín."
+   },
+   {
+    "title": "Tráfico en Acapulco este jueves 24 de diciembre: obras y vialidades afectadas",
+    "url": "https://www.aztecaguerrero.com/noticias/trafico-en-acapulco-este-jueves-24-de-diciembre-2026-obras-y-vialidades-afectadas/",
+    "source": "Azteca Guerrero",
+    "date": "2026-12-24T15:47:53+00:00",
+    "image": "https://tvazteca-guerrero-prod.web.arc-cdn.net/resizer/v2/DOJ4NCZG65CRXFSJQEIXLBRUCI.jpg?smart=true&auth=6376fe3b669a0a9d8a315f25ff0d024431cfbdfd85c30052912e59a34dd53a70&width=1200&height=630",
+    "summary": "La circulación en Acapulco registra tráfico lento y reducción de carriles este jueves por obras viales en la Costera y el corredor a Playa Bonfil, y por la alta afluencia previa a Navidad."
+   },
+   {
+    "title": "Se abarrotan los mercados y supermercados de Acapulco por las compras de última hora",
+    "url": "https://suracapulco.mx/se-abarrotan-los-mercados-y-supermercados-de-acapulco-por-las-compras-de-ultima-hora/",
+    "source": "El Sur Acapulco",
+    "date": "2026-12-24T11:08:39+00:00",
+    "image": "",
+    "summary": "Un día antes de la cena de Navidad, supermercados y mercados de Acapulco se llenaron por las compras de última hora, con largas filas y espera de hasta una hora en cajas."
    },
    {
     "title": "Ya hay una nueva verificación del agua en Icacos y Caleta, informa el Ayuntamiento",
-    "url": "https://lado.mx/noticia/22636312/",
+    "url": "https://suracapulco.mx/ya-hay-una-nueva-verificacion-del-agua-en-icacos-y-caleta-informa-el-ayuntamiento/",
     "source": "El Sur Acapulco",
-    "date": "2026-12-24T05:26:58+00:00",
+    "date": "2026-12-24T11:01:52+00:00",
     "image": "",
-    "summary": "Tras declararse no aptas las playas Icacos y Caleta, el Ayuntamiento de Acapulco informó una nueva verificación del agua con autoridades estatales, trabajos correctivos y más muestras cuyos resultados se darán a conocer."
-   },
-   {
-    "title": "Mantienen seguridad al exterior del penal de Las Cruces un día después del motín",
-    "url": "https://suracapulco.mx/mantienen-seguridad-al-exterior-del-penal-de-las-cruces-un-dia-despues-del-motin/",
-    "source": "El Sur Acapulco",
-    "date": "2026-12-23T15:00:00+00:00",
-    "image": "",
-    "summary": "Fuerzas de seguridad mantienen despliegue al exterior del penal de Las Cruces; familiares esperan información y fueron desalojados juzgados penales aledaños."
-   },
-   {
-    "title": "Motín en penal de Acapulco deja un interno muerto, dos reos fugados y decenas de heridos",
-    "url": "https://sociedadtrespuntocero.com/2026/12/motin-en-penal-de-acapulco-deja-un-interno-muerto-dos-reos-fugados-y-decenas-de-heridos/",
-    "source": "Sociedad 3.0",
-    "date": "2026-12-23T12:00:00+00:00",
-    "image": "",
-    "summary": "La Secretaría de Seguridad Pública de Guerrero reportó disturbios durante una requisa en el Cereso de Las Cruces, con lesionados y búsqueda de dos internos no localizados."
-   },
-   {
-    "title": "Beatriz Mojica escucha quejas en foro de derechos humanos",
-    "url": "https://guerrero.quadratin.com.mx/beatriz-mojica-escucha-quejas-en-foro-de-derechos-humanos/",
-    "source": "Quadratín Guerrero",
-    "date": "2026-12-17T04:25:16+00:00",
-    "image": "https://guerrero.quadratin.com.mx/www/wp-content/uploads/2026/12/bety1-1160x700.png",
-    "summary": "ACAPULCO, Gro., 16 de diciembre de 2026.- La precandidata única de Morena a la gubernatura de Guerrero, Beatriz Mojica Morga, recabó propuestas de distintos sectores de la población durante el foro Escucha para Transformar, enfocado en derechos humanos. En su mensaje de cierre, Mojica Morga afirmó que existe una deuda con los…"
-   },
-   {
-    "title": "Aprueba Uagro cuatro nuevas licenciaturas y especialidades de posgrado",
-    "url": "https://guerrero.quadratin.com.mx/aprueba-uagro-cuatro-nuevas-licenciaturas-y-especialidades-de-posgrado/",
-    "source": "Quadratín Guerrero",
-    "date": "2026-12-17T03:51:44+00:00",
-    "image": "https://guerrero.quadratin.com.mx/www/wp-content/uploads/2026/12/image-191-1160x700.png",
-    "summary": "ACAPULCO, Gro., 16 de diciembre de 2026.- El H. Consejo Universitario de la Universidad Autónoma de Guerrero (Uagro) aprobó por unanimidad la creación de cuatro nuevos programas educativos de licenciatura y posgrado, durante la Sesión Ordinaria celebrada este miércoles en modalidad híbrida. Con esta determinación, la Uagro amplía su…"
-   },
-   {
-    "title": "Rechazan hoteleros de Chilpancingo nuevo impuesto a hoteles en Acapulco",
-    "url": "https://guerrero.quadratin.com.mx/rechazan-hoteleros-de-chilpancingo-nuevo-impuesto-a-hoteles-en-acapulco/",
-    "source": "Quadratín Guerrero",
-    "date": "2026-12-17T03:28:50+00:00",
-    "image": "https://guerrero.quadratin.com.mx/www/wp-content/uploads/2026/12/hotelero-1160x700.jpeg",
-    "summary": "CHILPANCINGO, Gro., 16 de diciembre de 2026.- La Asociación Mexicana de Hoteles y Moteles de Chilpancingo rechazó el nuevo cobro de 35.19 pesos por habitación ocupada por noche, aprobado por el Congreso de Guerrero para Acapulco en la Ley de Ingresos municipal de 2027, al considerar que representa una doble carga fiscal para el sector…"
+    "summary": "Tras declararse no aptas las playas Icacos y Caleta, el Ayuntamiento informó que con autoridades estatales se hizo una nueva verificación del agua, se tomarán más muestras y se realizaron trabajos correctivos."
    }
   ],
   "lzc": [
    {
-    "title": "Michoacán registra sismo de 4.3 de intensidad en Cd Lázaro Cárdenas",
-    "url": "https://www.infobae.com/mexico/2026/12/23/michoacan-registra-sismo-de-43-de-intensidad-en-cd-lazaro-cardenas/",
-    "source": "Infobae",
-    "date": "2026-12-23T18:46:06+00:00",
-    "image": "https://www.infobae.com/resizer/v2/6FEUQO4LGRFYZGNBS7TRSM5SO4.jpg?auth=82f20c7f1645192d8e68a4f378b497ba3e1ec2f028a523ef9a6256964013ce3e&smart=true&width=1200&height=630&quality=85",
-    "summary": "Un sismo de 4.3 de magnitud se registró en el municipio de Cd Lázaro Cárdenas, Michoacán, según informó el Servicio Sismológico Nacional. El movimiento ocurrió a las 11:51 horas, a 31 km al sur de la ciudad, con una profundidad de 22.2 km."
+    "title": "Horarios de misas de Nochebuena y Navidad en la Catedral de Lázaro Cárdenas",
+    "url": "https://www.lavozdemichoacan.com.mx/michoacan/religion-michoacan/horarios-misas-nochebuena-navidad-catedrales-michoacan/",
+    "source": "La Voz de Michoacán",
+    "date": "2026-12-24T19:03:07+00:00",
+    "image": "",
+    "summary": "En la Catedral de Lázaro Cárdenas, la misa de Nochebuena de este 24 de diciembre será a las 20:00 horas; el 25 de diciembre habrá celebraciones a las 12:00, 18:00 y 19:00 horas, según los horarios confirmados por las sedes catedralicias de Michoacán."
+   },
+   {
+    "title": "Nochebuena inicia con sismo en México; ¿tembló en Michoacán?",
+    "url": "https://www.aztecamichoacan.com/noticias/nochebuena-inicia-con-sismo-en-mexico-temblo-en-michoacan/",
+    "source": "Azteca Michoacán",
+    "date": "2026-12-24T17:53:44+00:00",
+    "image": "https://tvazteca-michoacan-prod.web.arc-cdn.net/resizer/v2/WX7ICAWLANALTOYKYN3MESCYZQ.jpg?smart=true&auth=2b2c0adfc20735580cbfb4de1a3a4c8e7e1dee75a4350575e6129ef7a032a9c4&width=1200&height=630",
+    "summary": "Durante las primeras horas de este jueves no se reportaba un nuevo sismo con epicentro en Michoacán; el miércoles 23 se registró un movimiento de magnitud 4.0 a 31 kilómetros al sur de Ciudad Lázaro Cárdenas, sin daños informados."
+   },
+   {
+    "title": "Captan extraño objeto luminoso con forma de platillo en Lázaro Cárdenas",
+    "url": "https://www.aztecamichoacan.com/tendencia-y-viral/ovni-en-michoacan-captan-extrano-objeto-luminoso-con-forma-de-platillo/",
+    "source": "Azteca Michoacán",
+    "date": "2026-12-24T16:28:26+00:00",
+    "image": "https://tvazteca-michoacan-prod.web.arc-cdn.net/resizer/v2/2PHE2FXNINF5TAAKQCYSKYSZDI.jpg?smart=true&auth=fed0f453920de923a313f4375825d54af4178c3bea33a81503122402f63e7ca2&width=1200&height=630",
+    "summary": "Un video difundido en redes sociales muestra una figura con forma de platillo y luces sobre Lázaro Cárdenas; hasta el momento no hay información oficial que identifique el objeto ni confirme su origen."
    },
    {
     "title": "Cierre total en la autopista Siglo XXI por volcadura de tractocamión rumbo a la costa",
@@ -143,6 +167,22 @@
     "summary": "La circulación en la autopista Siglo XXI quedó cerrada en su totalidad la tarde del miércoles 23 de diciembre por la volcadura de un tractocamión en el tramo Las Cañas–Feliciano, en La Unión, Guerrero. Quienes viajen hacia Lázaro Cárdenas o Ixtapa-Zihuatanejo deben anticipar traslados y considerar retrasos; no se reportaron lesionados ni hora de reapertura."
    },
    {
+    "title": "Michoacán registra sismo de 4.3 de intensidad en Cd Lázaro Cárdenas",
+    "url": "https://www.infobae.com/mexico/2026/12/23/michoacan-registra-sismo-de-43-de-intensidad-en-cd-lazaro-cardenas/",
+    "source": "Infobae",
+    "date": "2026-12-23T18:46:06+00:00",
+    "image": "https://www.infobae.com/resizer/v2/6FEUQO4LGRFYZGNBS7TRSM5SO4.jpg?auth=82f20c7f1645192d8e68a4f378b497ba3e1ec2f028a523ef9a6256964013ce3e&smart=true&width=1200&height=630&quality=85",
+    "summary": "Un sismo de 4.3 de magnitud se registró en el municipio de Cd Lázaro Cárdenas, Michoacán, según informó el Servicio Sismológico Nacional. El movimiento ocurrió a las 11:51 horas, a 31 km al sur de la ciudad, con una profundidad de 22.2 km."
+   },
+   {
+    "title": "Despliegan 35 salvavidas en playas de Lázaro Cárdenas ante riesgo de ahogamientos en vacaciones",
+    "url": "https://ultranoticias.com.mx/despliegan-35-salvavidas-en-playas-de-lazaro-cardenas-ante-riesgo-de-ahogamientos-en-vacaciones/",
+    "source": "Ultranoticias",
+    "date": "2026-12-23T16:15:03+00:00",
+    "image": "",
+    "summary": "Autoridades municipales desplegaron a 35 salvavidas en playas de Lázaro Cárdenas y se coordinaron con corporaciones federales y estatales para prevenir accidentes durante la temporada decembrina, ante corrientes marinas, oleaje y consumo de alcohol."
+   },
+   {
     "title": "Trabajadores de Lázaro Cárdenas protestan por aguinaldos pendientes y adeudos médicos",
     "url": "https://pulsosur.com/trabajadores-lazaro-cardenas-protestan-aguinaldos-adeudos-medicos/",
     "source": "PulsoSur",
@@ -151,44 +191,12 @@
     "summary": "Empleados sindicalizados del Ayuntamiento de Lázaro Cárdenas retomaron protestas frente al Palacio Municipal para exigir días de aguinaldo pendientes y reembolsos por gastos médicos."
    },
    {
-    "title": "Michoacán registra sismo de 4.0 en Cd. Lázaro Cárdenas",
-    "url": "https://www.infobae.com/mexico/2026/12/23/michoacan-registra-sismo-de-40-de-intensidad-en-cd-lazaro-cardenas/?outputType=amp-type",
-    "source": "Infobae",
-    "date": "2026-12-23T07:16:00+00:00",
-    "image": "",
-    "summary": "El Servicio Sismológico Nacional reportó un sismo de magnitud 4.0 a las 01:16 horas, 31 km al sur de Ciudad Lázaro Cárdenas."
-   },
-   {
     "title": "Frenan entrada de más de 8 millones de cigarros presuntamente pirata en Lázaro Cárdenas",
     "url": "https://www.infobae.com/mexico/2026/12/23/de-camboya-a-michoacan-autoridades-frenan-la-entrada-de-mas-de-8-millones-de-cigarros-presuntamente-pirata-en-lazaro-cardenas/?outputType=amp-type",
     "source": "Infobae",
     "date": "2026-12-23T06:00:00+00:00",
     "image": "",
     "summary": "ANAM, Marina, FGR y SSPC aseguraron 8 millones 290 mil cigarros presuntamente falsificados en 829 bultos dentro de un contenedor procedente de Camboya."
-   },
-   {
-    "title": "BUSCARÁ CRUZ ROJA LC CONCRETAR PRIMERA AMBULANCIA DE TERAPIA INTENSIVA PARA 2027",
-    "url": "https://gentedelbalsas.mx/2026/12/22/buscara-cruz-roja-lc-concretar-primera-ambulancia-de-terapia-intensiva-para-2027/",
-    "source": "Gente del Balsas",
-    "date": "2026-12-22T06:03:23+00:00",
-    "image": "https://gentedelbalsas.mx/wp-content/uploads/2026/12/pagina1a22.jpg",
-    "summary": "La Delegación Local de la Cruz Roja Mexicana en Lázaro Cárdenas está cerrando este 2026 con resultados positivos en infraestructura, participación ciudadana y capacidad de respuesta. Sin embargo, el reto principal para el inicio de 2027 es cristalizar un proyecto clave para la salud regional: la adquisición de la primera ambulancia de…"
-   },
-   {
-    "title": "Marina fortalece los lazos de cercanía con la sociedad",
-    "url": "https://gentedelbalsas.mx/2026/12/22/marina-fortalece-los-lazos-de-cercania-con-la-sociedad/",
-    "source": "Gente del Balsas",
-    "date": "2026-12-22T06:03:18+00:00",
-    "image": "https://gentedelbalsas.mx/wp-content/uploads/2026/12/pagina1b22.jpg",
-    "summary": "La Secretaría de Marina, a través de la Armada de México, por conducto de la Décima Sexta Zona Naval, informa que personal naval participó en la Carrera Navideña 2026, realizada en el municipio de Lázaro Cárdenas, Michoacán, con el propósito de fomentar la actividad física, la sana convivencia y el fortalecimiento de los vínculos de…"
-   },
-   {
-    "title": "Mejora conectividad con Puerto LC; más carretera de 4 carriles de la Siglo XXI",
-    "url": "https://pacoriveranoticias.com/2026/12/21/mejora-conectividad-con-puerto-lc-mas-carretera-de-4-carriles-de-la-siglo-xxi/",
-    "source": "FR Noticias",
-    "date": "2026-12-22T03:59:21+00:00",
-    "image": "",
-    "summary": "Morelia, Michoacán.- Avanzan las obras de ampliación de la autopista Siglo XXI con la apertura de ocho kilómetros entre Tarétan y Tomendán. Esta vía dará servicio a más de 12 mil 200 vehículos diarios, informó el secretario de Comunicaciones y Obras Públicas, Rogelio Zarazúa Sánchez."
    }
   ]
  }
