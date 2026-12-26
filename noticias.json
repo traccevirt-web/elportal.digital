@@ -1,7 +1,23 @@
 {
- "generated_at": "2026-12-25T12:11:48.069431+00:00",
+ "generated_at": "2026-12-26T06:09:31.740162+00:00",
  "cities": {
   "ixtapa": [
+   {
+    "title": "Asesinan a balazos a un hombre cerca del fraccionamiento Joyas del Mar",
+    "url": "https://www.meganoticias.mx/ixtapa-zihuatanejo/noticia/asesinan-a-balazos-a-un-hombre-cerca-del-fraccionamiento-joyas-del-mar/801372",
+    "source": "Meganoticias",
+    "date": "2026-12-25T20:23:00+00:00",
+    "image": "https://www.meganoticias.mx/uploads/noticias/cuerpo/asesinan-a-balazos-a-un-hombre-cerca-del-fraccionamiento-joyas-del-mar-17982302370.jpg",
+    "summary": "Un hombre de aproximadamente 35 años fue asesinado de al menos tres impactos de bala la mañana de este viernes 25 de diciembre, sobre un camino de terracería ubicado en las inmediaciones del fraccionamiento Joyas del Mar y el conjunto habitacional Real Ixtapa, en el municipio de Zihuatanejo."
+   },
+   {
+    "title": "Muere atropellado en Navidad en Zihuatanejo",
+    "url": "https://guerrero.quadratin.com.mx/muere-atropellado-en-vispera-de-navidad-en-zihuatanejo-conductor-huye/",
+    "source": "Quadratín Guerrero",
+    "date": "2026-12-25T14:00:00+00:00",
+    "image": "",
+    "summary": "Un hombre de 45 años murió atropellado la noche de Nochebuena al intentar cruzar el bulevar que comunica al aeropuerto de Zihuatanejo, cerca del fraccionamiento Fragata; el conductor de la camioneta Volkswagen Robust abandonó el vehículo y huyó."
+   },
    {
     "title": "Motociclista lesionado tras chocar contra taxi en Agua de Correa",
     "url": "https://www.meganoticias.mx/cdmx/noticia/motociclista-lesionado-tras-chocar-contra-taxi-en-agua-de-correa/801336",
@@ -49,25 +65,33 @@
     "date": "2026-12-23T16:17:34+00:00",
     "image": "",
     "summary": "Autoridades localizaron frente a Playa Riscalillo al adolescente arrastrado por una corriente marina en Playa Larga el domingo; reiteran respetar indicaciones de seguridad al ingresar al mar."
-   },
-   {
-    "title": "Proyectan incrementar más de mil contribuyentes al pago del predial en Zihuatanejo",
-    "url": "https://despertardelacosta.net/proyectan-incrementar-mas-de-mil-contribuyentes-al-pago-del-predial-en-zihuatanejo/",
-    "source": "Despertar de la Costa",
-    "date": "2026-12-17T19:34:34+00:00",
-    "image": "https://despertardelacosta.net/wp-content/uploads/2026/12/proyectan-incrementar-mas-de-mil-contribuyentes-al-pago-del-predial-en-zihuatanejo-798786.jpg",
-    "summary": "La Dirección de Catastro de Zihuatanejo proyecta incrementar al menos cinco por ciento el número de contribuyentes que pagan el impuesto predial durante 2027 , equivalente a aproximadamente mil 800 personas adicionales , mediante una campaña de descuentos que comenzó este martes 15 de diciembre."
-   },
-   {
-    "title": "El crucero Crystal Serenity engalana la Bahía de Zihuatanejo con su llegada",
-    "url": "https://despertardelacosta.net/el-crucero-crystal-serenity-engalana-la-bahia-de-zihuatanejo-con-su-llegada/",
-    "source": "Despertar de la Costa",
-    "date": "2026-12-17T19:29:34+00:00",
-    "image": "https://despertardelacosta.net/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-9.23.09-PM.jpeg",
-    "summary": "La Bahía de Zihuatanejo recibió este miércoles al crucero de lujo Crystal Serenity, que arribó desde muy temprano con 345 pasajeros y 525 tripulantes, quienes disfrutaron de la belleza natural del destino."
    }
   ],
   "acapulco": [
+   {
+    "title": "Acapulco alcanza 76% de ocupación hotelera en Navidad; refuerzan vigilancia en corredores turísticos",
+    "url": "https://lado.mx/noticia/22644409/",
+    "source": "Lado.mx",
+    "date": "2026-12-25T22:25:58+00:00",
+    "image": "https://assets.heraldodemexico.com.mx/img/1798235871403-6x313j.jpeg",
+    "summary": "En medio de las celebraciones de Navidad y ante el incremento de la movilidad turística, autoridades de Guerrero intensificaron los operativos de seguridad y vigilancia en Acapulco, destino que este viernes alcanzó una ocupación hotelera del 76 por ciento."
+   },
+   {
+    "title": "Choca con casa y poste en Navidad en Acapulco",
+    "url": "https://guerrero.quadratin.com.mx/pierde-el-control-y-choca-con-casa-y-poste-en-plena-navidad-en-acapulco/",
+    "source": "Quadratín Guerrero",
+    "date": "2026-12-25T16:00:00+00:00",
+    "image": "",
+    "summary": "Un automovilista resultó lesionado la mañana de este viernes de Navidad al chocar contra la pared de una casa y un poste en la colonia Miramar, en la parte alta de Acapulco; paramédicos de la Cruz Roja lo auxiliaron."
+   },
+   {
+    "title": "Localizan a uno de los fugados del CERESO de Acapulco",
+    "url": "https://fiscaliaguerrero.gob.mx/index.php/2026/12/25/fge-guerrero-localiza-a-una-de-las-personas-privadas-de-la-libertad-que-se-fugaron-del-cereso-de-acapulco/",
+    "source": "FGE Guerrero",
+    "date": "2026-12-25T15:00:00+00:00",
+    "image": "",
+    "summary": "La Fiscalía de Guerrero informó que el 24 de diciembre fue localizado en la colonia Ciudad Renacimiento, en Acapulco, Lázaro «N», una de las personas que se fugaron del CERESO el 21 de diciembre; será reingresado al penal y continúa la búsqueda de los demás evadidos."
+   },
    {
     "title": "Acribillan a un hombre en terminal de camiones de Caleta",
     "url": "https://lorealdeguerrero.com.mx/acribillan-a-un-hombre-en-terminal-de-camiones-de-caleta/",
@@ -107,33 +131,17 @@
     "date": "2026-12-24T15:59:31+00:00",
     "image": "https://elfaroinformativo.com.mx/wp-content/uploads/2026/12/image-239-1160x700-1.png",
     "summary": "Autoridades estatales y federales recorrieron el Centro de Reinserción Social de Acapulco para verificar dormitorios y áreas comunes; con ello concluyó la primera etapa de la intervención tras el motín."
-   },
-   {
-    "title": "Tráfico en Acapulco este jueves 24 de diciembre: obras y vialidades afectadas",
-    "url": "https://www.aztecaguerrero.com/noticias/trafico-en-acapulco-este-jueves-24-de-diciembre-2026-obras-y-vialidades-afectadas/",
-    "source": "Azteca Guerrero",
-    "date": "2026-12-24T15:47:53+00:00",
-    "image": "https://tvazteca-guerrero-prod.web.arc-cdn.net/resizer/v2/DOJ4NCZG65CRXFSJQEIXLBRUCI.jpg?smart=true&auth=6376fe3b669a0a9d8a315f25ff0d024431cfbdfd85c30052912e59a34dd53a70&width=1200&height=630",
-    "summary": "La circulación en Acapulco registra tráfico lento y reducción de carriles este jueves por obras viales en la Costera y el corredor a Playa Bonfil, y por la alta afluencia previa a Navidad."
-   },
-   {
-    "title": "Se abarrotan los mercados y supermercados de Acapulco por las compras de última hora",
-    "url": "https://suracapulco.mx/se-abarrotan-los-mercados-y-supermercados-de-acapulco-por-las-compras-de-ultima-hora/",
-    "source": "El Sur Acapulco",
-    "date": "2026-12-24T11:08:39+00:00",
-    "image": "",
-    "summary": "Un día antes de la cena de Navidad, supermercados y mercados de Acapulco se llenaron por las compras de última hora, con largas filas y espera de hasta una hora en cajas."
-   },
-   {
-    "title": "Ya hay una nueva verificación del agua en Icacos y Caleta, informa el Ayuntamiento",
-    "url": "https://suracapulco.mx/ya-hay-una-nueva-verificacion-del-agua-en-icacos-y-caleta-informa-el-ayuntamiento/",
-    "source": "El Sur Acapulco",
-    "date": "2026-12-24T11:01:52+00:00",
-    "image": "",
-    "summary": "Tras declararse no aptas las playas Icacos y Caleta, el Ayuntamiento informó que con autoridades estatales se hizo una nueva verificación del agua, se tomarán más muestras y se realizaron trabajos correctivos."
    }
   ],
   "lzc": [
+   {
+    "title": "Arrastra corriente marina a un joven moreliano en Playa Tortuga, de Lázaro Cárdenas; continúa desaparecido",
+    "url": "https://www.lavozdemichoacan.com.mx/seguridad/emergencia/joven-moreliano-en-playa-tortuga-desaparecido-lazaro-cardenas/",
+    "source": "La Voz de Michoacán",
+    "date": "2026-12-26T01:06:49+00:00",
+    "image": "https://www.lavozdemichoacan.com.mx/wp-content/uploads/2026/12/joven-moreliano-playa-tortuga-desaparecido-lazaro-cardenas.jpeg",
+    "summary": "Ángel Gael, de 23 años, ingresó al agua cerca del Club La Playita y no pudo volver; Marina, Cruz Roja y pescadores encabezan el operativo, que se reanudará la mañana del sábado."
+   },
    {
     "title": "Horarios de misas de Nochebuena y Navidad en la Catedral de Lázaro Cárdenas",
     "url": "https://www.lavozdemichoacan.com.mx/michoacan/religion-michoacan/horarios-misas-nochebuena-navidad-catedrales-michoacan/",
@@ -189,14 +197,6 @@
     "date": "2026-12-23T13:02:21+00:00",
     "image": "",
     "summary": "Empleados sindicalizados del Ayuntamiento de Lázaro Cárdenas retomaron protestas frente al Palacio Municipal para exigir días de aguinaldo pendientes y reembolsos por gastos médicos."
-   },
-   {
-    "title": "Frenan entrada de más de 8 millones de cigarros presuntamente pirata en Lázaro Cárdenas",
-    "url": "https://www.infobae.com/mexico/2026/12/23/de-camboya-a-michoacan-autoridades-frenan-la-entrada-de-mas-de-8-millones-de-cigarros-presuntamente-pirata-en-lazaro-cardenas/?outputType=amp-type",
-    "source": "Infobae",
-    "date": "2026-12-23T06:00:00+00:00",
-    "image": "",
-    "summary": "ANAM, Marina, FGR y SSPC aseguraron 8 millones 290 mil cigarros presuntamente falsificados en 829 bultos dentro de un contenedor procedente de Camboya."
    }
   ]
  }
